@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09T05:28:21.935Z",
+  "updatedAt": "2026-12-09T20:32:22.542Z",
   "entries": {
     "volcengine/OpenViking": {
-      "pushedAt": "2026-12-09T04:38:19Z",
-      "scannedAt": "2026-12-09T05:26:41.864Z",
+      "pushedAt": "2026-12-09T16:59:57Z",
+      "scannedAt": "2026-12-09T20:29:05.717Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:41.864Z",
+        "scannedAt": "2026-12-09T20:29:05.717Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -23,6 +23,13 @@
               "severity": "high",
               "file": "frontend/scripts/lint.mjs",
               "line": 1,
+              "detail": "静态引入 node:child_process（运行时代码）"
+            },
+            {
+              "rule": "dangerous-module",
+              "severity": "high",
+              "file": "frontend/scripts/package.test.mjs",
+              "line": 2,
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
@@ -68,6 +75,13 @@
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
+              "rule": "dynamic-import-dynamic",
+              "severity": "medium",
+              "file": ".github/scripts/build-installer-zip.mjs",
+              "line": 51,
+              "detail": "import() 参数为运行时表达式，路径不可静态审计"
+            },
+            {
               "rule": "dangerous-module",
               "severity": "medium",
               "file": ".github/scripts/dsh-desktop-smoke.mjs",
@@ -106,14 +120,14 @@
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "frontend/scripts/package.test.mjs",
-              "line": 28,
+              "line": 30,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "frontend/scripts/package.test.mjs",
-              "line": 49,
+              "line": 51,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
@@ -127,22 +141,15 @@
               "rule": "dynamic-import-literal",
               "severity": "low",
               "file": "frontend/scripts/package.test.mjs",
-              "line": 37,
+              "line": 39,
               "detail": "动态 import() 固定路径 @openviking/react"
             },
             {
               "rule": "dynamic-import-literal",
               "severity": "low",
               "file": "frontend/scripts/package.test.mjs",
-              "line": 87,
+              "line": 89,
               "detail": "动态 import() 固定路径 @openviking/react"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "frontend/scripts/sync-library-swatches.mjs",
-              "line": 90,
-              "detail": "动态 import() 固定路径 prettier"
             }
           ],
           "scannedFiles": 30
@@ -153,17 +160,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:41.864Z",
+        "lastVerifiedAt": "2026-12-09T20:29:05.717Z",
         "resource": null
       },
       "resource": null
     },
     "nexu-io/open-design": {
-      "pushedAt": "2026-12-09T03:21:21Z",
-      "scannedAt": "2026-12-09T05:26:40.096Z",
+      "pushedAt": "2026-12-09T18:04:40Z",
+      "scannedAt": "2026-12-09T20:29:02.197Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:40.096Z",
+        "scannedAt": "2026-12-09T20:29:02.197Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -212,7 +219,7 @@
           "applyEntry": false,
           "buildStatus": "passing"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:40.096Z",
+        "lastVerifiedAt": "2026-12-09T20:29:02.197Z",
         "resource": null
       },
       "resource": null
@@ -405,11 +412,11 @@
       "resource": null
     },
     "Molunerfinn/PicGo": {
-      "pushedAt": "2026-12-05T03:25:54Z",
-      "scannedAt": "2026-12-05T07:13:06.103Z",
+      "pushedAt": "2026-12-09T07:49:53Z",
+      "scannedAt": "2026-12-09T20:29:11.304Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-05T07:13:06.103Z",
+        "scannedAt": "2026-12-09T20:29:11.304Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -430,17 +437,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-05T07:13:06.103Z",
+        "lastVerifiedAt": "2026-12-09T20:29:11.304Z",
         "resource": null
       },
       "resource": null
     },
     "anywhere-labs/dsh-desktop": {
-      "pushedAt": "2026-12-09T03:57:02Z",
-      "scannedAt": "2026-12-09T05:26:43.454Z",
+      "pushedAt": "2026-12-09T16:38:40Z",
+      "scannedAt": "2026-12-09T20:29:09.606Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:43.454Z",
+        "scannedAt": "2026-12-09T20:29:09.606Z",
         "confidence": 30,
         "security": {
           "level": "warn",
@@ -594,17 +601,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:43.454Z",
+        "lastVerifiedAt": "2026-12-09T20:29:09.606Z",
         "resource": null
       },
       "resource": null
     },
     "Tencent/WeKnora": {
-      "pushedAt": "2026-12-08T08:44:06Z",
-      "scannedAt": "2026-12-08T20:12:19.731Z",
+      "pushedAt": "2026-12-09T08:34:50Z",
+      "scannedAt": "2026-12-09T20:29:09.414Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:19.731Z",
+        "scannedAt": "2026-12-09T20:29:09.414Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -758,17 +765,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:19.731Z",
+        "lastVerifiedAt": "2026-12-09T20:29:09.414Z",
         "resource": null
       },
       "resource": null
     },
     "awesome-dsh-plugin/awesome-dsh-plugin": {
-      "pushedAt": "2026-12-08T22:57:40Z",
-      "scannedAt": "2026-12-09T05:26:45.324Z",
+      "pushedAt": "2026-12-09T19:43:23Z",
+      "scannedAt": "2026-12-09T20:29:15.246Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:45.324Z",
+        "scannedAt": "2026-12-09T20:29:15.246Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -880,7 +887,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:45.324Z",
+        "lastVerifiedAt": "2026-12-09T20:29:15.246Z",
         "resource": null
       },
       "resource": null
@@ -1186,11 +1193,11 @@
       "resource": null
     },
     "tt-a1i/archify": {
-      "pushedAt": "2026-12-09T01:52:45Z",
-      "scannedAt": "2026-12-09T05:26:40.013Z",
+      "pushedAt": "2026-12-09T15:34:55Z",
+      "scannedAt": "2026-12-09T20:29:02.033Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:40.013Z",
+        "scannedAt": "2026-12-09T20:29:02.033Z",
         "confidence": 30,
         "security": {
           "level": "warn",
@@ -1344,7 +1351,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:40.013Z",
+        "lastVerifiedAt": "2026-12-09T20:29:02.033Z",
         "resource": null
       },
       "resource": null
@@ -1505,11 +1512,11 @@
       "resource": null
     },
     "MemTensor/MemOS": {
-      "pushedAt": "2026-12-09T03:23:14Z",
-      "scannedAt": "2026-12-09T05:26:47.377Z",
+      "pushedAt": "2026-12-09T10:38:56Z",
+      "scannedAt": "2026-12-09T20:29:19.743Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:47.377Z",
+        "scannedAt": "2026-12-09T20:29:19.743Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -1663,7 +1670,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:47.377Z",
+        "lastVerifiedAt": "2026-12-09T20:29:19.743Z",
         "resource": null
       },
       "resource": null
@@ -2075,11 +2082,11 @@
       "resource": null
     },
     "ZSeven-W/openpencil": {
-      "pushedAt": "2026-12-09T02:37:39Z",
-      "scannedAt": "2026-12-09T05:26:53.489Z",
+      "pushedAt": "2026-12-09T15:23:35Z",
+      "scannedAt": "2026-12-09T20:29:28.795Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:53.489Z",
+        "scannedAt": "2026-12-09T20:29:28.795Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -2177,7 +2184,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:53.489Z",
+        "lastVerifiedAt": "2026-12-09T20:29:28.795Z",
         "resource": null
       },
       "resource": null
@@ -2385,11 +2392,11 @@
       "resource": null
     },
     "strukto-ai/mirage": {
-      "pushedAt": "2026-12-09T05:17:22Z",
-      "scannedAt": "2026-12-09T05:26:59.062Z",
+      "pushedAt": "2026-12-09T20:26:41Z",
+      "scannedAt": "2026-12-09T20:29:41.596Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:59.062Z",
+        "scannedAt": "2026-12-09T20:29:41.596Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -2431,17 +2438,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:59.062Z",
+        "lastVerifiedAt": "2026-12-09T20:29:41.596Z",
         "resource": null
       },
       "resource": null
     },
     "whiteguo233/OpenBiliClaw": {
-      "pushedAt": "2026-12-06T17:57:42Z",
-      "scannedAt": "2026-12-06T23:11:10.452Z",
+      "pushedAt": "2026-12-09T17:05:46Z",
+      "scannedAt": "2026-12-09T20:29:41.449Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T23:11:10.452Z",
+        "scannedAt": "2026-12-09T20:29:41.449Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -2553,17 +2560,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T23:11:10.452Z",
+        "lastVerifiedAt": "2026-12-09T20:29:41.449Z",
         "resource": null
       },
       "resource": null
     },
     "omdsh-dev/DSH-better-sidebar": {
-      "pushedAt": "2026-12-07T11:46:47Z",
-      "scannedAt": "2026-12-07T21:40:05.051Z",
+      "pushedAt": "2026-12-09T19:44:04Z",
+      "scannedAt": "2026-12-09T20:29:33.176Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T21:40:05.051Z",
+        "scannedAt": "2026-12-09T20:29:33.176Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -2619,7 +2626,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T21:40:05.051Z",
+        "lastVerifiedAt": "2026-12-09T20:29:33.176Z",
         "resource": null
       },
       "resource": null
@@ -2941,11 +2948,11 @@
       "resource": null
     },
     "dsh-market/dsh-market": {
-      "pushedAt": "2026-12-08T18:23:40Z",
-      "scannedAt": "2026-12-08T20:12:26.492Z",
+      "pushedAt": "2026-12-09T18:14:30Z",
+      "scannedAt": "2026-12-09T20:29:19.065Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:26.492Z",
+        "scannedAt": "2026-12-09T20:29:19.065Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -3015,17 +3022,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:26.492Z",
+        "lastVerifiedAt": "2026-12-09T20:29:19.065Z",
         "resource": null
       },
       "resource": null
     },
     "ccch1mneyyy/dsh-TUI": {
-      "pushedAt": "2026-12-09T05:00:52Z",
-      "scannedAt": "2026-12-09T05:26:51.691Z",
+      "pushedAt": "2026-12-09T20:08:28Z",
+      "scannedAt": "2026-12-09T20:29:26.051Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:51.691Z",
+        "scannedAt": "2026-12-09T20:29:26.051Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -3151,7 +3158,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:51.691Z",
+        "lastVerifiedAt": "2026-12-09T20:29:26.051Z",
         "resource": null
       },
       "resource": null
@@ -3409,11 +3416,11 @@
       "resource": null
     },
     "GanyuanRan/Aegis": {
-      "pushedAt": "2026-12-09T05:07:38Z",
-      "scannedAt": "2026-12-09T05:27:13.402Z",
+      "pushedAt": "2026-12-09T07:04:46Z",
+      "scannedAt": "2026-12-09T20:30:01.301Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:13.402Z",
+        "scannedAt": "2026-12-09T20:30:01.301Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -3434,7 +3441,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:13.402Z",
+        "lastVerifiedAt": "2026-12-09T20:30:01.301Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -3443,7 +3450,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:27:13.402Z"
+          "scannedAt": "2026-12-09T20:30:01.301Z"
         }
       },
       "resource": {
@@ -3454,7 +3461,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:27:13.402Z"
+        "scannedAt": "2026-12-09T20:30:01.301Z"
       }
     },
     "mem9-ai/mem9": {
@@ -3538,11 +3545,11 @@
       "resource": null
     },
     "bowenliang123/dsh-context": {
-      "pushedAt": "2026-12-09T05:09:43Z",
-      "scannedAt": "2026-12-09T05:26:56.152Z",
+      "pushedAt": "2026-12-09T16:30:19Z",
+      "scannedAt": "2026-12-09T20:29:33.409Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:56.152Z",
+        "scannedAt": "2026-12-09T20:29:33.409Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -3640,17 +3647,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:56.152Z",
+        "lastVerifiedAt": "2026-12-09T20:29:33.409Z",
         "resource": null
       },
       "resource": null
     },
     "agentrq/agentrq": {
-      "pushedAt": "2026-12-09T05:21:08Z",
-      "scannedAt": "2026-12-09T05:27:17.417Z",
+      "pushedAt": "2026-12-09T16:28:27Z",
+      "scannedAt": "2026-12-09T20:30:07.595Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:17.417Z",
+        "scannedAt": "2026-12-09T20:30:07.595Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -3804,7 +3811,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:17.417Z",
+        "lastVerifiedAt": "2026-12-09T20:30:07.595Z",
         "resource": null
       },
       "resource": null
@@ -3876,11 +3883,11 @@
       "resource": null
     },
     "TencentCloudBase/CloudBase-AI-Toolkit": {
-      "pushedAt": "2026-12-09T04:33:24Z",
-      "scannedAt": "2026-12-09T05:27:21.266Z",
+      "pushedAt": "2026-12-09T15:17:55Z",
+      "scannedAt": "2026-12-09T20:30:13.657Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:21.266Z",
+        "scannedAt": "2026-12-09T20:30:13.657Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -4034,17 +4041,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:21.266Z",
+        "lastVerifiedAt": "2026-12-09T20:30:13.657Z",
         "resource": null
       },
       "resource": null
     },
     "NanmiCoder/dsh-agent-teams": {
-      "pushedAt": "2026-12-09T03:39:12Z",
-      "scannedAt": "2026-12-09T05:27:03.599Z",
+      "pushedAt": "2026-12-09T09:54:48Z",
+      "scannedAt": "2026-12-09T20:29:45.914Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:03.599Z",
+        "scannedAt": "2026-12-09T20:29:45.914Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -4102,14 +4109,14 @@
               "rule": "external-endpoint",
               "severity": "low",
               "file": "lib/index.js",
-              "line": 186,
+              "line": 188,
               "detail": "硬编码外联地址 x（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "lib/index.js",
-              "line": 425,
+              "line": 746,
               "detail": "硬编码外联地址 x（非生态白名单域）"
             }
           ],
@@ -4121,16 +4128,16 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:03.599Z",
+        "lastVerifiedAt": "2026-12-09T20:29:45.914Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
           "lifecycleHooks": [],
           "modelCalls": false,
           "hasCommands": false,
-          "dashboards": 4,
+          "dashboards": 12,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:27:03.599Z"
+          "scannedAt": "2026-12-09T20:29:45.913Z"
         }
       },
       "resource": {
@@ -4139,9 +4146,9 @@
         "lifecycleHooks": [],
         "modelCalls": false,
         "hasCommands": false,
-        "dashboards": 4,
+        "dashboards": 12,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:27:03.599Z"
+        "scannedAt": "2026-12-09T20:29:45.913Z"
       }
     },
     "PicGo/PicGo-Core": {
@@ -4332,11 +4339,11 @@
       "resource": null
     },
     "vostride/agent-qa": {
-      "pushedAt": "2026-12-08T17:18:38Z",
-      "scannedAt": "2026-12-08T20:13:12.540Z",
+      "pushedAt": "2026-12-09T18:08:24Z",
+      "scannedAt": "2026-12-09T20:30:23.959Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:12.540Z",
+        "scannedAt": "2026-12-09T20:30:23.959Z",
         "confidence": 30,
         "security": {
           "level": "warn",
@@ -4441,7 +4448,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:12.540Z",
+        "lastVerifiedAt": "2026-12-09T20:30:23.959Z",
         "resource": null
       },
       "resource": null
@@ -4554,11 +4561,11 @@
       "resource": null
     },
     "MemTensor/memmy-agent": {
-      "pushedAt": "2026-12-09T03:50:52Z",
-      "scannedAt": "2026-12-09T05:27:07.743Z",
+      "pushedAt": "2026-12-09T14:27:18Z",
+      "scannedAt": "2026-12-09T20:29:51.189Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:07.743Z",
+        "scannedAt": "2026-12-09T20:29:51.189Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -4712,7 +4719,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:07.743Z",
+        "lastVerifiedAt": "2026-12-09T20:29:51.189Z",
         "resource": null
       },
       "resource": null
@@ -5481,11 +5488,11 @@
       "resource": null
     },
     "superdesigndev/treg": {
-      "pushedAt": "2026-12-09T05:23:07Z",
-      "scannedAt": "2026-12-09T05:26:49.077Z",
+      "pushedAt": "2026-12-09T20:17:57Z",
+      "scannedAt": "2026-12-09T20:29:22.152Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:49.077Z",
+        "scannedAt": "2026-12-09T20:29:22.152Z",
         "confidence": 80,
         "security": {
           "level": "pass",
@@ -5513,7 +5520,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:49.077Z",
+        "lastVerifiedAt": "2026-12-09T20:29:22.152Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -5522,7 +5529,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:26:49.077Z"
+          "scannedAt": "2026-12-09T20:29:22.152Z"
         }
       },
       "resource": {
@@ -5533,7 +5540,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:26:49.077Z"
+        "scannedAt": "2026-12-09T20:29:22.152Z"
       }
     },
     "sandbaseai/sandbase-harness": {
@@ -6891,11 +6898,11 @@
       "resource": null
     },
     "tingly-dev/tingly-box": {
-      "pushedAt": "2026-12-09T04:37:39Z",
-      "scannedAt": "2026-12-09T05:27:49.387Z",
+      "pushedAt": "2026-12-09T17:00:43Z",
+      "scannedAt": "2026-12-09T20:31:02.602Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:49.387Z",
+        "scannedAt": "2026-12-09T20:31:02.602Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -6958,7 +6965,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:49.387Z",
+        "lastVerifiedAt": "2026-12-09T20:31:02.602Z",
         "resource": null
       },
       "resource": null
@@ -7009,11 +7016,11 @@
       "resource": null
     },
     "morluto/rea": {
-      "pushedAt": "2026-12-09T05:22:36Z",
-      "scannedAt": "2026-12-09T05:26:40.028Z",
+      "pushedAt": "2026-12-09T20:27:05Z",
+      "scannedAt": "2026-12-09T20:29:02.886Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:40.028Z",
+        "scannedAt": "2026-12-09T20:29:02.886Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -7167,7 +7174,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:40.028Z",
+        "lastVerifiedAt": "2026-12-09T20:29:02.886Z",
         "resource": null
       },
       "resource": null
@@ -7685,11 +7692,11 @@
       "resource": null
     },
     "zhoushoujianwork/easyeda-agent": {
-      "pushedAt": "2026-12-08T09:09:56Z",
-      "scannedAt": "2026-12-08T20:12:53.514Z",
+      "pushedAt": "2026-12-09T15:45:33Z",
+      "scannedAt": "2026-12-09T20:30:01.398Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:53.514Z",
+        "scannedAt": "2026-12-09T20:30:01.398Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -7710,7 +7717,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:53.514Z",
+        "lastVerifiedAt": "2026-12-09T20:30:01.398Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -7719,7 +7726,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-08T20:12:53.514Z"
+          "scannedAt": "2026-12-09T20:30:01.398Z"
         }
       },
       "resource": {
@@ -7730,7 +7737,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-08T20:12:53.514Z"
+        "scannedAt": "2026-12-09T20:30:01.398Z"
       }
     },
     "vlln/whale-girl": {
@@ -7967,11 +7974,11 @@
       "resource": null
     },
     "V1ki/dsh-plugin-subscriptions": {
-      "pushedAt": "2026-12-03T08:03:36Z",
-      "scannedAt": "2026-12-03T11:13:43.282Z",
+      "pushedAt": "2026-12-09T07:39:23Z",
+      "scannedAt": "2026-12-09T20:30:33.802Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-03T11:13:43.282Z",
+        "scannedAt": "2026-12-09T20:30:33.802Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -8020,7 +8027,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-03T11:13:43.282Z",
+        "lastVerifiedAt": "2026-12-09T20:30:33.802Z",
         "resource": null
       },
       "resource": null
@@ -8475,11 +8482,11 @@
       }
     },
     "anysearch-team/anysearch-dsh": {
-      "pushedAt": "2026-12-08T09:23:42Z",
-      "scannedAt": "2026-12-08T20:13:15.857Z",
+      "pushedAt": "2026-12-09T14:20:37Z",
+      "scannedAt": "2026-12-09T20:30:29.092Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:15.857Z",
+        "scannedAt": "2026-12-09T20:30:29.092Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -8522,43 +8529,78 @@
             {
               "rule": "external-endpoint",
               "severity": "low",
+              "file": "lib/client.js",
+              "line": 8,
+              "detail": "硬编码外联地址 anysearch.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "lib/row-page.js",
+              "line": 44,
+              "detail": "硬编码外联地址 api.anysearch.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "lib/row-page.js",
+              "line": 46,
+              "detail": "硬编码外联地址 www.anysearch.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
               "file": "scripts/dsh-compat-smoke.mjs",
-              "line": 19,
+              "line": 26,
               "detail": "硬编码外联地址 api.anysearch.test（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "scripts/dsh-compat-smoke.mjs",
-              "line": 27,
+              "line": 34,
+              "detail": "硬编码外联地址 example.test（非生态白名单域）"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "scripts/dsh-compat-smoke.mjs",
+              "line": 47,
+              "detail": "动态 import() 固定路径 @deepseek-ai/dsh-session-projection"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "scripts/dsh-compat-smoke.mjs",
+              "line": 58,
+              "detail": "动态 import() 固定路径 @deepseek-ai/dsh-tools/pipeline"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/dsh-compat-smoke.mjs",
+              "line": 74,
+              "detail": "硬编码外联地址 api.anysearch.test（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/dsh-compat-smoke.mjs",
+              "line": 117,
               "detail": "硬编码外联地址 example.test（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "scripts/dsh-compat-smoke.mjs",
-              "line": 50,
+              "line": 130,
               "detail": "硬编码外联地址 api.anysearch.test（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "scripts/dsh-compat-smoke.mjs",
-              "line": 66,
-              "detail": "硬编码外联地址 example.test（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/dsh-compat-smoke.mjs",
-              "line": 78,
-              "detail": "硬编码外联地址 api.anysearch.test（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/dsh-compat-smoke.mjs",
-              "line": 80,
+              "line": 132,
               "detail": "硬编码外联地址 example.test（非生态白名单域）"
             },
             {
@@ -8583,7 +8625,7 @@
               "detail": "硬编码外联地址 httpbin.dev（非生态白名单域）"
             }
           ],
-          "scannedFiles": 16
+          "scannedFiles": 21
         },
         "health": {
           "manifestValid": true,
@@ -8591,7 +8633,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:15.857Z",
+        "lastVerifiedAt": "2026-12-09T20:30:29.092Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -8600,7 +8642,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-08T20:13:15.857Z"
+          "scannedAt": "2026-12-09T20:30:29.092Z"
         }
       },
       "resource": {
@@ -8611,7 +8653,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-08T20:13:15.857Z"
+        "scannedAt": "2026-12-09T20:30:29.092Z"
       }
     },
     "ZSeven-W/dsh-ios": {
@@ -8835,11 +8877,11 @@
       }
     },
     "kelai141/dsh-mobile-apk": {
-      "pushedAt": "2026-12-06T12:34:00Z",
-      "scannedAt": "2026-12-06T16:19:34.585Z",
+      "pushedAt": "2026-12-09T13:49:30Z",
+      "scannedAt": "2026-12-09T20:30:10.905Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T16:19:34.585Z",
+        "scannedAt": "2026-12-09T20:30:10.905Z",
         "confidence": 30,
         "security": {
           "level": "warn",
@@ -8993,7 +9035,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T16:19:34.585Z",
+        "lastVerifiedAt": "2026-12-09T20:30:10.905Z",
         "resource": null
       },
       "resource": null
@@ -9306,11 +9348,11 @@
       }
     },
     "omdsh-dev/dsh-mnemon": {
-      "pushedAt": "2026-12-08T18:39:05Z",
-      "scannedAt": "2026-12-08T20:12:57.485Z",
+      "pushedAt": "2026-12-09T18:22:42Z",
+      "scannedAt": "2026-12-09T20:30:07.514Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:57.485Z",
+        "scannedAt": "2026-12-09T20:30:07.514Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -9464,7 +9506,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:57.485Z",
+        "lastVerifiedAt": "2026-12-09T20:30:07.514Z",
         "resource": null
       },
       "resource": null
@@ -9978,11 +10020,11 @@
       "resource": null
     },
     "elysia395/dsh-wallpaper-engine": {
-      "pushedAt": "2026-12-09T01:13:50Z",
-      "scannedAt": "2026-12-09T05:26:51.259Z",
+      "pushedAt": "2026-12-09T14:24:42Z",
+      "scannedAt": "2026-12-09T20:29:25.326Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:51.259Z",
+        "scannedAt": "2026-12-09T20:29:25.326Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -10061,14 +10103,14 @@
               "rule": "external-endpoint",
               "severity": "low",
               "file": "lib/serve.js",
-              "line": 694,
+              "line": 722,
               "detail": "硬编码外联地址 x（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "lib/serve.js",
-              "line": 713,
+              "line": 741,
               "detail": "硬编码外联地址 x（非生态白名单域）"
             }
           ],
@@ -10080,7 +10122,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:51.259Z",
+        "lastVerifiedAt": "2026-12-09T20:29:25.326Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -10089,7 +10131,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:26:51.259Z"
+          "scannedAt": "2026-12-09T20:29:25.326Z"
         }
       },
       "resource": {
@@ -10100,7 +10142,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:26:51.259Z"
+        "scannedAt": "2026-12-09T20:29:25.326Z"
       }
     },
     "Han-1413141/dsh-cost-meter": {
@@ -10181,11 +10223,11 @@
       }
     },
     "imsai-sh/awesome-deepseek-harness-plugins": {
-      "pushedAt": "2026-12-08T16:40:19Z",
-      "scannedAt": "2026-12-08T20:13:36.816Z",
+      "pushedAt": "2026-12-09T18:55:56Z",
+      "scannedAt": "2026-12-09T20:30:54.150Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:36.816Z",
+        "scannedAt": "2026-12-09T20:30:54.150Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -10339,7 +10381,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:36.816Z",
+        "lastVerifiedAt": "2026-12-09T20:30:54.150Z",
         "resource": null
       },
       "resource": null
@@ -10578,11 +10620,11 @@
       "resource": null
     },
     "pulseaiclub/phi": {
-      "pushedAt": "2026-12-08T15:51:33Z",
-      "scannedAt": "2026-12-08T20:13:05.210Z",
+      "pushedAt": "2026-12-09T13:34:01Z",
+      "scannedAt": "2026-12-09T20:30:14.749Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:05.210Z",
+        "scannedAt": "2026-12-09T20:30:14.749Z",
         "confidence": 55,
         "security": {
           "level": "pass",
@@ -10595,7 +10637,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:05.210Z",
+        "lastVerifiedAt": "2026-12-09T20:30:14.749Z",
         "resource": null
       },
       "resource": null
@@ -11177,11 +11219,11 @@
       "resource": null
     },
     "Mars-Sea/dsh-commandcode-provider": {
-      "pushedAt": "2026-12-08T08:14:27Z",
-      "scannedAt": "2026-12-08T20:13:30.862Z",
+      "pushedAt": "2026-12-09T08:35:25Z",
+      "scannedAt": "2026-12-09T20:30:45.935Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:30.862Z",
+        "scannedAt": "2026-12-09T20:30:45.935Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -11335,7 +11377,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:30.862Z",
+        "lastVerifiedAt": "2026-12-09T20:30:45.935Z",
         "resource": null
       },
       "resource": null
@@ -11605,11 +11647,11 @@
       }
     },
     "flizzywine/dsh-tavern": {
-      "pushedAt": "2026-12-09T04:38:13Z",
-      "scannedAt": "2026-12-09T05:27:11.312Z",
+      "pushedAt": "2026-12-09T19:14:29Z",
+      "scannedAt": "2026-12-09T20:29:57.359Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:11.312Z",
+        "scannedAt": "2026-12-09T20:29:57.359Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -11707,7 +11749,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:11.312Z",
+        "lastVerifiedAt": "2026-12-09T20:29:57.359Z",
         "resource": null
       },
       "resource": null
@@ -11736,11 +11778,11 @@
       "resource": null
     },
     "platonai/Browser4": {
-      "pushedAt": "2026-12-09T03:37:32Z",
-      "scannedAt": "2026-12-09T05:27:19.523Z",
+      "pushedAt": "2026-12-09T17:56:27Z",
+      "scannedAt": "2026-12-09T20:30:11.131Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:19.523Z",
+        "scannedAt": "2026-12-09T20:30:11.131Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -11831,17 +11873,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:19.523Z",
+        "lastVerifiedAt": "2026-12-09T20:30:11.131Z",
         "resource": null
       },
       "resource": null
     },
     "Clarklevis1995/dsh-mobile": {
-      "pushedAt": "2026-12-05T03:38:10Z",
-      "scannedAt": "2026-12-05T07:13:44.326Z",
+      "pushedAt": "2026-12-09T13:51:00Z",
+      "scannedAt": "2026-12-09T20:30:19.472Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-05T07:13:44.326Z",
+        "scannedAt": "2026-12-09T20:30:19.472Z",
         "confidence": 30,
         "security": {
           "level": "warn",
@@ -11882,7 +11924,7 @@
               "detail": "动态 import() 固定路径 ./liquid-refraction.js?v=20261106-ocean-photo-v1"
             }
           ],
-          "scannedFiles": 13
+          "scannedFiles": 14
         },
         "health": {
           "manifestValid": false,
@@ -11890,7 +11932,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-05T07:13:44.326Z",
+        "lastVerifiedAt": "2026-12-09T20:30:19.472Z",
         "resource": null
       },
       "resource": null
@@ -12094,11 +12136,11 @@
       "resource": null
     },
     "wecode-ai/Wegent": {
-      "pushedAt": "2026-12-09T05:25:51Z",
-      "scannedAt": "2026-12-09T05:27:25.072Z",
+      "pushedAt": "2026-12-09T20:23:44Z",
+      "scannedAt": "2026-12-09T20:30:20.889Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:25.072Z",
+        "scannedAt": "2026-12-09T20:30:20.889Z",
         "confidence": 30,
         "security": {
           "level": "warn",
@@ -12189,17 +12231,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:25.072Z",
+        "lastVerifiedAt": "2026-12-09T20:30:20.889Z",
         "resource": null
       },
       "resource": null
     },
     "liguobao/ds-harness-remote": {
-      "pushedAt": "2026-12-08T14:32:58Z",
-      "scannedAt": "2026-12-08T20:12:38.569Z",
+      "pushedAt": "2026-12-09T16:08:26Z",
+      "scannedAt": "2026-12-09T20:29:38.260Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:38.569Z",
+        "scannedAt": "2026-12-09T20:29:38.260Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -12269,7 +12311,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:38.569Z",
+        "lastVerifiedAt": "2026-12-09T20:29:38.260Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -12278,7 +12320,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 2,
-          "scannedAt": "2026-12-08T20:12:38.569Z"
+          "scannedAt": "2026-12-09T20:29:38.260Z"
         }
       },
       "resource": {
@@ -12289,7 +12331,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 2,
-        "scannedAt": "2026-12-08T20:12:38.569Z"
+        "scannedAt": "2026-12-09T20:29:38.260Z"
       }
     },
     "anbeime/skill": {
@@ -12431,11 +12473,11 @@
       "resource": null
     },
     "plastic-labs/honcho": {
-      "pushedAt": "2026-12-08T22:41:55Z",
-      "scannedAt": "2026-12-09T05:26:50.689Z",
+      "pushedAt": "2026-12-09T20:22:09Z",
+      "scannedAt": "2026-12-09T20:29:24.020Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:50.689Z",
+        "scannedAt": "2026-12-09T20:29:24.020Z",
         "confidence": 55,
         "security": {
           "level": "pass",
@@ -12448,17 +12490,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:50.689Z",
+        "lastVerifiedAt": "2026-12-09T20:29:24.020Z",
         "resource": null
       },
       "resource": null
     },
     "LivXue/dsh-plugin-shop": {
-      "pushedAt": "2026-12-08T15:19:04Z",
-      "scannedAt": "2026-12-08T20:13:20.147Z",
+      "pushedAt": "2026-12-09T14:30:03Z",
+      "scannedAt": "2026-12-09T20:30:34.383Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:20.147Z",
+        "scannedAt": "2026-12-09T20:30:34.383Z",
         "confidence": 55,
         "security": {
           "level": "pass",
@@ -12471,7 +12513,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:20.147Z",
+        "lastVerifiedAt": "2026-12-09T20:30:34.383Z",
         "resource": null
       },
       "resource": null
@@ -12910,11 +12952,11 @@
       }
     },
     "DDDMUC/dsh-free-search": {
-      "pushedAt": "2026-12-08T12:38:25Z",
-      "scannedAt": "2026-12-08T20:12:49.809Z",
+      "pushedAt": "2026-12-09T14:18:42Z",
+      "scannedAt": "2026-12-09T20:29:54.096Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:49.809Z",
+        "scannedAt": "2026-12-09T20:29:54.096Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -13068,7 +13110,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:49.809Z",
+        "lastVerifiedAt": "2026-12-09T20:29:54.096Z",
         "resource": null
       },
       "resource": null
@@ -13628,11 +13670,11 @@
       }
     },
     "MichengAI/dsh-skills-manager": {
-      "pushedAt": "2026-12-07T01:59:15Z",
-      "scannedAt": "2026-12-07T07:39:06.986Z",
+      "pushedAt": "2026-12-09T16:15:26Z",
+      "scannedAt": "2026-12-09T20:30:34.799Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T07:39:06.986Z",
+        "scannedAt": "2026-12-09T20:30:34.799Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -13695,7 +13737,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T07:39:06.986Z",
+        "lastVerifiedAt": "2026-12-09T20:30:34.799Z",
         "resource": {
           "weight": "heavy",
           "hotPathHooks": [
@@ -13709,7 +13751,7 @@
           "hasCommands": false,
           "dashboards": 1,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-07T07:39:06.986Z"
+          "scannedAt": "2026-12-09T20:30:34.799Z"
         }
       },
       "resource": {
@@ -13725,7 +13767,7 @@
         "hasCommands": false,
         "dashboards": 1,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-07T07:39:06.986Z"
+        "scannedAt": "2026-12-09T20:30:34.799Z"
       }
     },
     "FishBottle7/opencode2dsh": {
@@ -14025,11 +14067,11 @@
       "resource": null
     },
     "agentic-os-org/ANOLISA": {
-      "pushedAt": "2026-12-09T05:01:27Z",
-      "scannedAt": "2026-12-09T05:27:31.790Z",
+      "pushedAt": "2026-12-09T17:53:12Z",
+      "scannedAt": "2026-12-09T20:30:32.568Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:31.790Z",
+        "scannedAt": "2026-12-09T20:30:32.568Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -14183,7 +14225,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:31.790Z",
+        "lastVerifiedAt": "2026-12-09T20:30:32.568Z",
         "resource": null
       },
       "resource": null
@@ -14460,11 +14502,11 @@
       "resource": null
     },
     "dsh-tauri/deepseek-harness-desktop": {
-      "pushedAt": "2026-12-09T05:09:27Z",
-      "scannedAt": "2026-12-09T05:27:02.101Z",
+      "pushedAt": "2026-12-09T07:30:52Z",
+      "scannedAt": "2026-12-09T20:29:43.425Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:02.101Z",
+        "scannedAt": "2026-12-09T20:29:43.425Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -14597,7 +14639,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:02.101Z",
+        "lastVerifiedAt": "2026-12-09T20:29:43.425Z",
         "resource": null
       },
       "resource": null
@@ -14767,11 +14809,11 @@
       "resource": null
     },
     "dataelement/dsh-desktop": {
-      "pushedAt": "2026-12-09T02:59:15Z",
-      "scannedAt": "2026-12-09T05:26:45.135Z",
+      "pushedAt": "2026-12-09T15:36:36Z",
+      "scannedAt": "2026-12-09T20:29:15.365Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:45.135Z",
+        "scannedAt": "2026-12-09T20:29:15.365Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -14869,7 +14911,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:45.135Z",
+        "lastVerifiedAt": "2026-12-09T20:29:15.365Z",
         "resource": null
       },
       "resource": null
@@ -14983,11 +15025,11 @@
       "resource": null
     },
     "yyh-001/DSH-X": {
-      "pushedAt": "2026-12-09T04:49:29Z",
-      "scannedAt": "2026-12-09T05:27:28.637Z",
+      "pushedAt": "2026-12-09T10:41:57Z",
+      "scannedAt": "2026-12-09T20:30:26.867Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:28.637Z",
+        "scannedAt": "2026-12-09T20:30:26.867Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -15141,7 +15183,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:28.637Z",
+        "lastVerifiedAt": "2026-12-09T20:30:26.867Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -15150,7 +15192,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:27:28.637Z"
+          "scannedAt": "2026-12-09T20:30:26.867Z"
         }
       },
       "resource": {
@@ -15161,7 +15203,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:27:28.637Z"
+        "scannedAt": "2026-12-09T20:30:26.867Z"
       }
     },
     "lingfengQAQ/webnovel-writer": {
@@ -15188,11 +15230,11 @@
       "resource": null
     },
     "dream-num/univer-workspace": {
-      "pushedAt": "2026-12-08T16:07:28Z",
-      "scannedAt": "2026-12-08T20:12:49.777Z",
+      "pushedAt": "2026-12-09T07:11:14Z",
+      "scannedAt": "2026-12-09T20:29:54.101Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:49.777Z",
+        "scannedAt": "2026-12-09T20:29:54.101Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -15332,7 +15374,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:49.777Z",
+        "lastVerifiedAt": "2026-12-09T20:29:54.101Z",
         "resource": null
       },
       "resource": null
@@ -15575,11 +15617,11 @@
       "resource": null
     },
     "anywhere-labs/Agents-Anywhere": {
-      "pushedAt": "2026-12-09T04:53:08Z",
-      "scannedAt": "2026-12-09T05:27:00.800Z",
+      "pushedAt": "2026-12-09T20:24:15Z",
+      "scannedAt": "2026-12-09T20:29:38.497Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:00.800Z",
+        "scannedAt": "2026-12-09T20:29:38.497Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -15733,17 +15775,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:00.800Z",
+        "lastVerifiedAt": "2026-12-09T20:29:38.497Z",
         "resource": null
       },
       "resource": null
     },
     "dingminhua/dsh-connect-workbuddy": {
-      "pushedAt": "2026-12-08T15:18:55Z",
-      "scannedAt": "2026-12-08T20:12:47.955Z",
+      "pushedAt": "2026-12-09T13:16:02Z",
+      "scannedAt": "2026-12-09T20:29:48.115Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:47.955Z",
+        "scannedAt": "2026-12-09T20:29:48.115Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -15897,7 +15939,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:47.955Z",
+        "lastVerifiedAt": "2026-12-09T20:29:48.115Z",
         "resource": null
       },
       "resource": null
@@ -15926,11 +15968,11 @@
       "resource": null
     },
     "Ikalus1988/MisakaNet": {
-      "pushedAt": "2026-12-09T05:25:48Z",
-      "scannedAt": "2026-12-09T05:27:36.489Z",
+      "pushedAt": "2026-12-09T20:27:49Z",
+      "scannedAt": "2026-12-09T20:30:40.059Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:36.489Z",
+        "scannedAt": "2026-12-09T20:30:40.059Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -16084,7 +16126,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:36.489Z",
+        "lastVerifiedAt": "2026-12-09T20:30:40.059Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -16093,7 +16135,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:27:36.489Z"
+          "scannedAt": "2026-12-09T20:30:40.059Z"
         }
       },
       "resource": {
@@ -16104,15 +16146,15 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:27:36.489Z"
+        "scannedAt": "2026-12-09T20:30:40.059Z"
       }
     },
     "kenryu42/cc-safety-net": {
-      "pushedAt": "2026-12-09T02:32:08Z",
-      "scannedAt": "2026-12-09T05:27:05.846Z",
+      "pushedAt": "2026-12-09T09:18:57Z",
+      "scannedAt": "2026-12-09T20:29:48.803Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:05.846Z",
+        "scannedAt": "2026-12-09T20:29:48.803Z",
         "confidence": 70,
         "security": {
           "level": "pass",
@@ -16125,7 +16167,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:05.846Z",
+        "lastVerifiedAt": "2026-12-09T20:29:48.803Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -16134,7 +16176,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:27:05.846Z"
+          "scannedAt": "2026-12-09T20:29:48.803Z"
         }
       },
       "resource": {
@@ -16145,7 +16187,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:27:05.846Z"
+        "scannedAt": "2026-12-09T20:29:48.803Z"
       }
     },
     "sixtysevenlf/dsh-blender-plugin": {
@@ -16630,11 +16672,11 @@
       "resource": null
     },
     "QingYunA/answer-me-with-html": {
-      "pushedAt": "2026-12-09T04:12:43Z",
-      "scannedAt": "2026-12-09T05:26:54.924Z",
+      "pushedAt": "2026-12-09T19:54:28Z",
+      "scannedAt": "2026-12-09T20:29:31.428Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:54.924Z",
+        "scannedAt": "2026-12-09T20:29:31.428Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -16746,7 +16788,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:54.924Z",
+        "lastVerifiedAt": "2026-12-09T20:29:31.428Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -16755,7 +16797,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 2,
-          "scannedAt": "2026-12-09T05:26:54.924Z"
+          "scannedAt": "2026-12-09T20:29:31.428Z"
         }
       },
       "resource": {
@@ -16766,7 +16808,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 2,
-        "scannedAt": "2026-12-09T05:26:54.924Z"
+        "scannedAt": "2026-12-09T20:29:31.428Z"
       }
     },
     "c1overzz/dsh-bili-scroll": {
@@ -16952,11 +16994,11 @@
       }
     },
     "iflytek/skillhub": {
-      "pushedAt": "2026-12-09T04:15:23Z",
-      "scannedAt": "2026-12-09T05:26:56.247Z",
+      "pushedAt": "2026-12-09T09:54:57Z",
+      "scannedAt": "2026-12-09T20:29:33.711Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:56.247Z",
+        "scannedAt": "2026-12-09T20:29:33.711Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -17012,7 +17054,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:56.247Z",
+        "lastVerifiedAt": "2026-12-09T20:29:33.711Z",
         "resource": null
       },
       "resource": null
@@ -17119,11 +17161,11 @@
       }
     },
     "Nwflower/dsh-claude-style": {
-      "pushedAt": "2026-12-08T14:19:22Z",
-      "scannedAt": "2026-12-08T20:13:14.739Z",
+      "pushedAt": "2026-12-09T18:07:05Z",
+      "scannedAt": "2026-12-09T20:30:27.221Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:14.739Z",
+        "scannedAt": "2026-12-09T20:30:27.221Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -17214,7 +17256,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:14.739Z",
+        "lastVerifiedAt": "2026-12-09T20:30:27.221Z",
         "resource": null
       },
       "resource": null
@@ -18247,11 +18289,11 @@
       "resource": null
     },
     "Ariestar/sivtr": {
-      "pushedAt": "2026-12-08T20:00:43Z",
-      "scannedAt": "2026-12-08T20:13:53.427Z",
+      "pushedAt": "2026-12-09T09:24:15Z",
+      "scannedAt": "2026-12-09T20:31:23.207Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:53.427Z",
+        "scannedAt": "2026-12-09T20:31:23.207Z",
         "confidence": 55,
         "security": {
           "level": "pass",
@@ -18272,7 +18314,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:53.427Z",
+        "lastVerifiedAt": "2026-12-09T20:31:23.207Z",
         "resource": null
       },
       "resource": null
@@ -18508,11 +18550,11 @@
       "resource": null
     },
     "Alice-Marx/dsh-model-router": {
-      "pushedAt": "2026-12-06T15:21:38Z",
-      "scannedAt": "2026-12-06T16:19:37.795Z",
+      "pushedAt": "2026-12-09T14:03:49Z",
+      "scannedAt": "2026-12-09T20:30:16.781Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T16:19:37.795Z",
+        "scannedAt": "2026-12-09T20:30:16.781Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -18631,7 +18673,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T16:19:37.795Z",
+        "lastVerifiedAt": "2026-12-09T20:30:16.781Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -18640,7 +18682,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-06T16:19:37.795Z"
+          "scannedAt": "2026-12-09T20:30:16.781Z"
         }
       },
       "resource": {
@@ -18651,7 +18693,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-06T16:19:37.795Z"
+        "scannedAt": "2026-12-09T20:30:16.781Z"
       }
     },
     "acryldev/acryl": {
@@ -18871,11 +18913,11 @@
       "resource": null
     },
     "Nwflower/dsh-chat-import": {
-      "pushedAt": "2026-12-06T04:30:54Z",
-      "scannedAt": "2026-12-06T07:02:21.107Z",
+      "pushedAt": "2026-12-09T16:00:10Z",
+      "scannedAt": "2026-12-09T20:31:08.204Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T07:02:21.107Z",
+        "scannedAt": "2026-12-09T20:31:08.204Z",
         "confidence": 70,
         "security": {
           "level": "pass",
@@ -18888,7 +18930,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T07:02:21.107Z",
+        "lastVerifiedAt": "2026-12-09T20:31:08.204Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -18897,7 +18939,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-06T07:02:21.107Z"
+          "scannedAt": "2026-12-09T20:31:08.204Z"
         }
       },
       "resource": {
@@ -18908,7 +18950,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-06T07:02:21.107Z"
+        "scannedAt": "2026-12-09T20:31:08.204Z"
       }
     },
     "WSL043/dsh-codex-subscription": {
@@ -19160,11 +19202,11 @@
       }
     },
     "XDTrees/dsh-xdpool": {
-      "pushedAt": "2026-12-07T09:49:29Z",
-      "scannedAt": "2026-12-07T21:41:02.221Z",
+      "pushedAt": "2026-12-09T17:06:14Z",
+      "scannedAt": "2026-12-09T20:30:32.067Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T21:41:02.221Z",
+        "scannedAt": "2026-12-09T20:30:32.066Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -19318,17 +19360,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T21:41:02.221Z",
+        "lastVerifiedAt": "2026-12-09T20:30:32.066Z",
         "resource": null
       },
       "resource": null
     },
     "PerryLink/dsh-auto-review": {
-      "pushedAt": "2026-12-06T04:10:46Z",
-      "scannedAt": "2026-12-06T07:02:36.940Z",
+      "pushedAt": "2026-12-09T13:30:26Z",
+      "scannedAt": "2026-12-09T20:31:24.428Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T07:02:36.940Z",
+        "scannedAt": "2026-12-09T20:31:24.428Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -19338,6 +19380,13 @@
               "severity": "medium",
               "file": "scripts/check-lockfile-drift.mjs",
               "line": 15,
+              "detail": "静态引入 node:child_process（工具链脚本）"
+            },
+            {
+              "rule": "dangerous-module",
+              "severity": "medium",
+              "file": "scripts/check-published.mjs",
+              "line": 4,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -19376,7 +19425,7 @@
               "detail": "静态引入 node:child_process（工具链脚本）"
             }
           ],
-          "scannedFiles": 16
+          "scannedFiles": 18
         },
         "health": {
           "manifestValid": true,
@@ -19384,7 +19433,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T07:02:36.940Z",
+        "lastVerifiedAt": "2026-12-09T20:31:24.428Z",
         "resource": null
       },
       "resource": null
@@ -19592,11 +19641,11 @@
       "resource": null
     },
     "xiajiajun516/dsh-config-manager": {
-      "pushedAt": "2026-12-08T14:17:20Z",
-      "scannedAt": "2026-12-08T20:13:35.277Z",
+      "pushedAt": "2026-12-09T16:30:26Z",
+      "scannedAt": "2026-12-09T20:30:52.143Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:35.277Z",
+        "scannedAt": "2026-12-09T20:30:52.143Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -19631,7 +19680,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:35.277Z",
+        "lastVerifiedAt": "2026-12-09T20:30:52.143Z",
         "resource": null
       },
       "resource": null
@@ -20000,11 +20049,11 @@
       "resource": null
     },
     "PerryLink/dsh-industry-research": {
-      "pushedAt": "2026-12-06T04:08:45Z",
-      "scannedAt": "2026-12-06T07:02:38.940Z",
+      "pushedAt": "2026-12-09T13:27:18Z",
+      "scannedAt": "2026-12-09T20:31:35.049Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T07:02:38.940Z",
+        "scannedAt": "2026-12-09T20:31:35.049Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -20014,6 +20063,13 @@
               "severity": "medium",
               "file": "scripts/check-lockfile-drift.mjs",
               "line": 15,
+              "detail": "静态引入 node:child_process（工具链脚本）"
+            },
+            {
+              "rule": "dangerous-module",
+              "severity": "medium",
+              "file": "scripts/check-published.mjs",
+              "line": 4,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -20059,7 +20115,7 @@
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             }
           ],
-          "scannedFiles": 9
+          "scannedFiles": 11
         },
         "health": {
           "manifestValid": true,
@@ -20067,17 +20123,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T07:02:38.940Z",
+        "lastVerifiedAt": "2026-12-09T20:31:35.049Z",
         "resource": null
       },
       "resource": null
     },
     "PerryLink/dsh-research-report": {
-      "pushedAt": "2026-12-06T04:14:38Z",
-      "scannedAt": "2026-12-06T07:02:42.136Z",
+      "pushedAt": "2026-12-09T13:30:43Z",
+      "scannedAt": "2026-12-09T20:31:37.589Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T07:02:42.136Z",
+        "scannedAt": "2026-12-09T20:31:37.589Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -20087,6 +20143,13 @@
               "severity": "medium",
               "file": "scripts/check-lockfile-drift.mjs",
               "line": 15,
+              "detail": "静态引入 node:child_process（工具链脚本）"
+            },
+            {
+              "rule": "dangerous-module",
+              "severity": "medium",
+              "file": "scripts/check-published.mjs",
+              "line": 4,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -20139,7 +20202,7 @@
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             }
           ],
-          "scannedFiles": 10
+          "scannedFiles": 12
         },
         "health": {
           "manifestValid": true,
@@ -20147,7 +20210,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T07:02:42.136Z",
+        "lastVerifiedAt": "2026-12-09T20:31:37.589Z",
         "resource": null
       },
       "resource": null
@@ -20652,11 +20715,11 @@
       "resource": null
     },
     "wenbin-wb/dsh-bridge": {
-      "pushedAt": "2026-12-07T17:55:28Z",
-      "scannedAt": "2026-12-07T21:41:37.818Z",
+      "pushedAt": "2026-12-09T10:13:01Z",
+      "scannedAt": "2026-12-09T20:31:21.921Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T21:41:37.818Z",
+        "scannedAt": "2026-12-09T20:31:21.921Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -20733,7 +20796,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T21:41:37.818Z",
+        "lastVerifiedAt": "2026-12-09T20:31:21.921Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -20742,7 +20805,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-07T21:41:37.818Z"
+          "scannedAt": "2026-12-09T20:31:21.921Z"
         }
       },
       "resource": {
@@ -20753,7 +20816,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-07T21:41:37.818Z"
+        "scannedAt": "2026-12-09T20:31:21.921Z"
       }
     },
     "awesome-dsh-plugin/dsh-find-plugin": {
@@ -20836,11 +20899,11 @@
       "resource": null
     },
     "FeatherHunter/dsh-mattpocock-skills-deck": {
-      "pushedAt": "2026-12-08T13:12:10Z",
-      "scannedAt": "2026-12-08T20:13:33.333Z",
+      "pushedAt": "2026-12-09T14:50:14Z",
+      "scannedAt": "2026-12-09T20:30:48.485Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:33.333Z",
+        "scannedAt": "2026-12-09T20:30:48.485Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -20910,7 +20973,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:33.333Z",
+        "lastVerifiedAt": "2026-12-09T20:30:48.485Z",
         "resource": null
       },
       "resource": null
@@ -20965,11 +21028,11 @@
       }
     },
     "taxueseek/argo": {
-      "pushedAt": "2026-12-07T01:26:28Z",
-      "scannedAt": "2026-12-07T07:40:03.085Z",
+      "pushedAt": "2026-12-09T12:25:47Z",
+      "scannedAt": "2026-12-09T20:31:19.624Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T07:40:03.085Z",
+        "scannedAt": "2026-12-09T20:31:19.624Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -21039,7 +21102,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T07:40:03.085Z",
+        "lastVerifiedAt": "2026-12-09T20:31:19.624Z",
         "resource": null
       },
       "resource": null
@@ -21112,11 +21175,11 @@
       }
     },
     "tencent-connect/dsh-qqbot": {
-      "pushedAt": "2026-12-07T11:00:42Z",
-      "scannedAt": "2026-12-07T21:41:04.191Z",
+      "pushedAt": "2026-12-09T06:31:19Z",
+      "scannedAt": "2026-12-09T20:30:36.997Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T21:41:04.191Z",
+        "scannedAt": "2026-12-09T20:30:36.997Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -21127,6 +21190,13 @@
               "file": "lib/host/adapter.js",
               "line": 48,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "lib/client.js",
+              "line": 978,
+              "detail": "硬编码外联地址 bot.q.qq.com（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
@@ -21151,7 +21221,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T21:41:04.191Z",
+        "lastVerifiedAt": "2026-12-09T20:30:36.997Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -21160,7 +21230,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-07T21:41:04.191Z"
+          "scannedAt": "2026-12-09T20:30:36.997Z"
         }
       },
       "resource": {
@@ -21171,7 +21241,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-07T21:41:04.191Z"
+        "scannedAt": "2026-12-09T20:30:36.997Z"
       }
     },
     "oil-oil/dsh-oil-creator": {
@@ -23293,11 +23363,11 @@
       }
     },
     "Ychris12138/dsh-usage-stats": {
-      "pushedAt": "2026-12-09T05:24:07Z",
-      "scannedAt": "2026-12-09T05:28:09.187Z",
+      "pushedAt": "2026-12-09T05:37:38Z",
+      "scannedAt": "2026-12-09T20:31:49.220Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:09.187Z",
+        "scannedAt": "2026-12-09T20:31:49.220Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -23451,7 +23521,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:09.187Z",
+        "lastVerifiedAt": "2026-12-09T20:31:49.220Z",
         "resource": {
           "weight": "medium",
           "hotPathHooks": [],
@@ -23462,7 +23532,7 @@
           "hasCommands": false,
           "dashboards": 11,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:28:09.187Z"
+          "scannedAt": "2026-12-09T20:31:49.220Z"
         }
       },
       "resource": {
@@ -23475,7 +23545,7 @@
         "hasCommands": false,
         "dashboards": 11,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:28:09.187Z"
+        "scannedAt": "2026-12-09T20:31:49.220Z"
       }
     },
     "SiriLee/dsh-rewind": {
@@ -23649,11 +23719,11 @@
       "resource": null
     },
     "flymysql/dsh-remote": {
-      "pushedAt": "2026-12-09T04:24:03Z",
-      "scannedAt": "2026-12-09T05:27:47.392Z",
+      "pushedAt": "2026-12-09T19:24:35Z",
+      "scannedAt": "2026-12-09T20:30:56.658Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:47.392Z",
+        "scannedAt": "2026-12-09T20:30:56.658Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -23709,7 +23779,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:47.392Z",
+        "lastVerifiedAt": "2026-12-09T20:30:56.658Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -23718,7 +23788,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 2,
-          "scannedAt": "2026-12-09T05:27:47.392Z"
+          "scannedAt": "2026-12-09T20:30:56.658Z"
         }
       },
       "resource": {
@@ -23729,7 +23799,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 2,
-        "scannedAt": "2026-12-09T05:27:47.392Z"
+        "scannedAt": "2026-12-09T20:30:56.658Z"
       }
     },
     "Finderchangchang/brewreel": {
@@ -23946,11 +24016,11 @@
       }
     },
     "beancookie/awesome-dsh-plugin": {
-      "pushedAt": "2026-12-08T01:58:12Z",
-      "scannedAt": "2026-12-08T07:32:16.443Z",
+      "pushedAt": "2026-12-09T11:17:24Z",
+      "scannedAt": "2026-12-09T20:31:46.848Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T07:32:16.443Z",
+        "scannedAt": "2026-12-09T20:31:46.848Z",
         "confidence": 70,
         "security": {
           "level": "pass",
@@ -23985,7 +24055,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T07:32:16.443Z",
+        "lastVerifiedAt": "2026-12-09T20:31:46.848Z",
         "resource": null
       },
       "resource": null
@@ -24333,11 +24403,11 @@
       "resource": null
     },
     "jaccen/Awesome-Gaussian-Skills": {
-      "pushedAt": "2026-12-08T10:09:43Z",
-      "scannedAt": "2026-12-08T20:14:14.471Z",
+      "pushedAt": "2026-12-09T06:29:12Z",
+      "scannedAt": "2026-12-09T20:31:45.443Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:14:14.471Z",
+        "scannedAt": "2026-12-09T20:31:45.443Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -24365,7 +24435,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:14:14.471Z",
+        "lastVerifiedAt": "2026-12-09T20:31:45.443Z",
         "resource": null
       },
       "resource": null
@@ -25619,11 +25689,11 @@
       "resource": null
     },
     "Sutera-Diffusus/dsh-whale-musume": {
-      "pushedAt": "2026-12-08T14:15:11Z",
-      "scannedAt": "2026-12-08T20:13:57.218Z",
+      "pushedAt": "2026-12-09T16:29:14Z",
+      "scannedAt": "2026-12-09T20:31:32.245Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:57.218Z",
+        "scannedAt": "2026-12-09T20:31:32.245Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -25777,7 +25847,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:57.218Z",
+        "lastVerifiedAt": "2026-12-09T20:31:32.245Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -25786,7 +25856,7 @@
           "hasCommands": false,
           "dashboards": 1,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-08T20:13:57.218Z"
+          "scannedAt": "2026-12-09T20:31:32.245Z"
         }
       },
       "resource": {
@@ -25797,15 +25867,15 @@
         "hasCommands": false,
         "dashboards": 1,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-08T20:13:57.218Z"
+        "scannedAt": "2026-12-09T20:31:32.245Z"
       }
     },
     "dingminhua/dsh-connect-trae": {
-      "pushedAt": "2026-12-08T12:58:00Z",
-      "scannedAt": "2026-12-08T20:13:47.859Z",
+      "pushedAt": "2026-12-09T13:16:44Z",
+      "scannedAt": "2026-12-09T20:31:10.903Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:47.859Z",
+        "scannedAt": "2026-12-09T20:31:10.903Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -25959,7 +26029,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:47.859Z",
+        "lastVerifiedAt": "2026-12-09T20:31:10.903Z",
         "resource": null
       },
       "resource": null
@@ -26203,11 +26273,11 @@
       }
     },
     "Amakurai/dsh-liketavern": {
-      "pushedAt": "2026-12-02T06:13:08Z",
-      "scannedAt": "2026-12-02T08:43:11.412Z",
+      "pushedAt": "2026-12-09T06:11:49Z",
+      "scannedAt": "2026-12-09T20:31:30.130Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-02T08:43:11.412Z",
+        "scannedAt": "2026-12-09T20:31:30.130Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -26284,7 +26354,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-02T08:43:11.412Z",
+        "lastVerifiedAt": "2026-12-09T20:31:30.130Z",
         "resource": {
           "weight": "heavy",
           "hotPathHooks": [
@@ -26301,7 +26371,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-02T08:43:11.412Z"
+          "scannedAt": "2026-12-09T20:31:30.130Z"
         }
       },
       "resource": {
@@ -26320,7 +26390,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-02T08:43:11.412Z"
+        "scannedAt": "2026-12-09T20:31:30.130Z"
       }
     },
     "ymh0000123/dsh-theme-endfield": {
@@ -26484,11 +26554,11 @@
       "resource": null
     },
     "PerryLink/dsh-memento": {
-      "pushedAt": "2026-12-06T03:09:11Z",
-      "scannedAt": "2026-12-06T07:03:08.932Z",
+      "pushedAt": "2026-12-09T13:28:16Z",
+      "scannedAt": "2026-12-09T20:32:09.280Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T07:03:08.932Z",
+        "scannedAt": "2026-12-09T20:32:09.280Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -26505,6 +26575,13 @@
               "severity": "medium",
               "file": "scripts/check-lockfile-drift.mjs",
               "line": 15,
+              "detail": "静态引入 node:child_process（工具链脚本）"
+            },
+            {
+              "rule": "dangerous-module",
+              "severity": "medium",
+              "file": "scripts/check-published.mjs",
+              "line": 4,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -26550,7 +26627,7 @@
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             }
           ],
-          "scannedFiles": 27
+          "scannedFiles": 30
         },
         "health": {
           "manifestValid": true,
@@ -26558,7 +26635,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T07:03:08.932Z",
+        "lastVerifiedAt": "2026-12-09T20:32:09.280Z",
         "resource": {
           "weight": "medium",
           "hotPathHooks": [],
@@ -26570,7 +26647,7 @@
           "hasCommands": false,
           "dashboards": 3,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-06T07:03:08.932Z"
+          "scannedAt": "2026-12-09T20:32:09.280Z"
         }
       },
       "resource": {
@@ -26584,7 +26661,7 @@
         "hasCommands": false,
         "dashboards": 3,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-06T07:03:08.932Z"
+        "scannedAt": "2026-12-09T20:32:09.280Z"
       }
     },
     "sjh9714/dsh-win32": {
@@ -28147,11 +28224,11 @@
       }
     },
     "amlyczz/dsh-agy-link": {
-      "pushedAt": "2026-12-09T03:49:10Z",
-      "scannedAt": "2026-12-09T05:27:56.017Z",
+      "pushedAt": "2026-12-09T18:01:33Z",
+      "scannedAt": "2026-12-09T20:31:12.636Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:56.017Z",
+        "scannedAt": "2026-12-09T20:31:12.636Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -28186,7 +28263,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:56.017Z",
+        "lastVerifiedAt": "2026-12-09T20:31:12.636Z",
         "resource": null
       },
       "resource": null
@@ -28610,11 +28687,11 @@
       }
     },
     "PerryLink/dsh-permission-rules": {
-      "pushedAt": "2026-12-06T04:12:32Z",
-      "scannedAt": "2026-12-06T07:03:12.844Z",
+      "pushedAt": "2026-12-09T13:39:50Z",
+      "scannedAt": "2026-12-09T20:32:11.967Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T07:03:12.844Z",
+        "scannedAt": "2026-12-09T20:32:11.966Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -28624,6 +28701,13 @@
               "severity": "medium",
               "file": "scripts/check-lockfile-drift.mjs",
               "line": 15,
+              "detail": "静态引入 node:child_process（工具链脚本）"
+            },
+            {
+              "rule": "dangerous-module",
+              "severity": "medium",
+              "file": "scripts/check-published.mjs",
+              "line": 4,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -28697,7 +28781,7 @@
               "detail": "动态 import() 固定路径 undici"
             }
           ],
-          "scannedFiles": 10
+          "scannedFiles": 12
         },
         "health": {
           "manifestValid": true,
@@ -28705,17 +28789,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T07:03:12.844Z",
+        "lastVerifiedAt": "2026-12-09T20:32:11.966Z",
         "resource": null
       },
       "resource": null
     },
     "Leslie-SSS/seeWxapkg": {
-      "pushedAt": "2026-12-06T16:24:43Z",
-      "scannedAt": "2026-12-06T23:11:58.677Z",
+      "pushedAt": "2026-12-09T15:25:57Z",
+      "scannedAt": "2026-12-09T20:32:15.996Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T23:11:58.677Z",
+        "scannedAt": "2026-12-09T20:32:15.996Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -28726,6 +28810,20 @@
               "file": "backend/internal/beautify/server.js",
               "line": 10,
               "detail": "运行时代码引入 worker_threads"
+            },
+            {
+              "rule": "dangerous-module",
+              "severity": "medium",
+              "file": "scripts/check_fixture_sizes.mjs",
+              "line": 3,
+              "detail": "静态引入 node:child_process（工具链脚本）"
+            },
+            {
+              "rule": "dangerous-module",
+              "severity": "medium",
+              "file": "scripts/check_fixture_sizes.test.mjs",
+              "line": 2,
+              "detail": "静态引入 node:child_process（工具链脚本）"
             }
           ],
           "scannedFiles": 30
@@ -28736,7 +28834,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T23:11:58.677Z",
+        "lastVerifiedAt": "2026-12-09T20:32:15.996Z",
         "resource": null
       },
       "resource": null
@@ -29277,11 +29375,11 @@
       }
     },
     "Tabbit-Browser/dsh-tabbit": {
-      "pushedAt": "2026-11-26T09:11:15Z",
-      "scannedAt": "2026-11-26T14:57:27.490Z",
+      "pushedAt": "2026-12-09T09:14:47Z",
+      "scannedAt": "2026-12-09T20:32:18.322Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-11-26T14:57:27.490Z",
+        "scannedAt": "2026-12-09T20:32:18.322Z",
         "confidence": 70,
         "security": {
           "level": "pass",
@@ -29294,7 +29392,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-11-26T14:57:27.490Z",
+        "lastVerifiedAt": "2026-12-09T20:32:18.322Z",
         "resource": null
       },
       "resource": null
@@ -29543,11 +29641,11 @@
       }
     },
     "Noob-stupid/dsh-plugin-gating-hub": {
-      "pushedAt": "2026-12-09T01:15:53Z",
-      "scannedAt": "2026-12-09T05:28:17.148Z",
+      "pushedAt": "2026-12-09T16:25:46Z",
+      "scannedAt": "2026-12-09T20:32:15.710Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:17.148Z",
+        "scannedAt": "2026-12-09T20:32:15.710Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -29631,7 +29729,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:17.148Z",
+        "lastVerifiedAt": "2026-12-09T20:32:15.710Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -29640,7 +29738,7 @@
           "hasCommands": false,
           "dashboards": 1,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:28:17.148Z"
+          "scannedAt": "2026-12-09T20:32:15.710Z"
         }
       },
       "resource": {
@@ -29651,7 +29749,7 @@
         "hasCommands": false,
         "dashboards": 1,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:28:17.148Z"
+        "scannedAt": "2026-12-09T20:32:15.710Z"
       }
     },
     "AskTheWay/dsh-auto-memory": {
@@ -30540,11 +30638,11 @@
       }
     },
     "MichengAI/dsh-im-connect": {
-      "pushedAt": "2026-12-06T23:12:22Z",
-      "scannedAt": "2026-12-07T07:40:59.537Z",
+      "pushedAt": "2026-12-09T10:11:45Z",
+      "scannedAt": "2026-12-09T20:32:02.673Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T07:40:59.537Z",
+        "scannedAt": "2026-12-09T20:32:02.673Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -30691,7 +30789,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T07:40:59.537Z",
+        "lastVerifiedAt": "2026-12-09T20:32:02.673Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -30700,7 +30798,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-07T07:40:59.537Z"
+          "scannedAt": "2026-12-09T20:32:02.673Z"
         }
       },
       "resource": {
@@ -30711,7 +30809,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-07T07:40:59.537Z"
+        "scannedAt": "2026-12-09T20:32:02.673Z"
       }
     },
     "universe-st/dsh-game-material-master": {
@@ -30855,11 +30953,11 @@
       }
     },
     "zaofan-make/dsh-qqbot": {
-      "pushedAt": "2026-12-09T01:25:25Z",
-      "scannedAt": "2026-12-09T05:27:57.214Z",
+      "pushedAt": "2026-12-09T18:18:00Z",
+      "scannedAt": "2026-12-09T20:31:17.214Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:57.214Z",
+        "scannedAt": "2026-12-09T20:31:17.214Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -30894,7 +30992,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:57.214Z",
+        "lastVerifiedAt": "2026-12-09T20:31:17.214Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -30903,7 +31001,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 2,
-          "scannedAt": "2026-12-09T05:27:57.214Z"
+          "scannedAt": "2026-12-09T20:31:17.213Z"
         }
       },
       "resource": {
@@ -30914,15 +31012,15 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 2,
-        "scannedAt": "2026-12-09T05:27:57.214Z"
+        "scannedAt": "2026-12-09T20:31:17.213Z"
       }
     },
     "duhu2000/dsh-mcp-connector": {
-      "pushedAt": "2026-12-04T05:38:51Z",
-      "scannedAt": "2026-12-04T07:44:36.940Z",
+      "pushedAt": "2026-12-09T10:35:13Z",
+      "scannedAt": "2026-12-09T20:32:05.509Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-04T07:44:36.940Z",
+        "scannedAt": "2026-12-09T20:32:05.509Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -30964,17 +31062,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-04T07:44:36.940Z",
+        "lastVerifiedAt": "2026-12-09T20:32:05.509Z",
         "resource": null
       },
       "resource": null
     },
     "eleckoi/ElecKoi": {
-      "pushedAt": "2026-12-07T09:27:15Z",
-      "scannedAt": "2026-12-07T21:42:14.513Z",
+      "pushedAt": "2026-12-09T14:08:56Z",
+      "scannedAt": "2026-12-09T20:32:10.175Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T21:42:14.513Z",
+        "scannedAt": "2026-12-09T20:32:10.175Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -31114,7 +31212,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T21:42:14.513Z",
+        "lastVerifiedAt": "2026-12-09T20:32:10.175Z",
         "resource": null
       },
       "resource": null
@@ -31194,11 +31292,11 @@
       }
     },
     "dphmoblie/deepseek-harness-android": {
-      "pushedAt": "2026-12-09T05:18:23Z",
-      "scannedAt": "2026-12-09T05:28:10.748Z",
+      "pushedAt": "2026-12-09T16:49:25Z",
+      "scannedAt": "2026-12-09T20:31:56.085Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:10.748Z",
+        "scannedAt": "2026-12-09T20:31:56.085Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -31352,17 +31450,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:10.748Z",
+        "lastVerifiedAt": "2026-12-09T20:31:56.085Z",
         "resource": null
       },
       "resource": null
     },
     "zhuzhaoyun/Molio": {
-      "pushedAt": "2026-12-08T15:48:39Z",
-      "scannedAt": "2026-12-08T20:13:33.144Z",
+      "pushedAt": "2026-12-09T07:24:36Z",
+      "scannedAt": "2026-12-09T20:30:48.886Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:33.144Z",
+        "scannedAt": "2026-12-09T20:30:48.886Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -31516,7 +31614,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:33.144Z",
+        "lastVerifiedAt": "2026-12-09T20:30:48.886Z",
         "resource": null
       },
       "resource": null
@@ -31704,11 +31802,11 @@
       }
     },
     "EternalNight996/memory-eternal": {
-      "pushedAt": "2026-12-08T17:18:47Z",
-      "scannedAt": "2026-12-08T20:13:55.032Z",
+      "pushedAt": "2026-12-09T17:16:45Z",
+      "scannedAt": "2026-12-09T20:31:27.456Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:55.032Z",
+        "scannedAt": "2026-12-09T20:31:27.456Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -31862,7 +31960,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:55.032Z",
+        "lastVerifiedAt": "2026-12-09T20:31:27.456Z",
         "resource": {
           "weight": "medium",
           "hotPathHooks": [],
@@ -31873,7 +31971,7 @@
           "hasCommands": false,
           "dashboards": 1,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-08T20:13:55.032Z"
+          "scannedAt": "2026-12-09T20:31:27.456Z"
         }
       },
       "resource": {
@@ -31886,7 +31984,7 @@
         "hasCommands": false,
         "dashboards": 1,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-08T20:13:55.032Z"
+        "scannedAt": "2026-12-09T20:31:27.456Z"
       }
     },
     "LiarMTTT/TavernWeave": {
@@ -32203,11 +32301,11 @@
       "resource": null
     },
     "LarryE135/dsh-flash-presets": {
-      "pushedAt": "2026-12-09T02:50:08Z",
-      "scannedAt": "2026-12-09T05:27:57.584Z",
+      "pushedAt": "2026-12-09T19:10:47Z",
+      "scannedAt": "2026-12-09T20:31:15.161Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:57.584Z",
+        "scannedAt": "2026-12-09T20:31:15.161Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -32216,35 +32314,35 @@
               "rule": "dangerous-module",
               "severity": "high",
               "file": "lib/delivery-gate.js",
-              "line": 15,
+              "line": 4,
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "lib/bundle.js",
-              "line": 26,
+              "line": 13,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "lib/fl-bash-row.js",
-              "line": 56,
+              "line": 34,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "lib/fl-bash-row.js",
-              "line": 93,
+              "line": 68,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "lib/fl-bash-row.js",
-              "line": 95,
+              "line": 69,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
@@ -32265,7 +32363,7 @@
               "rule": "dangerous-module",
               "severity": "medium",
               "file": "scripts/bench-release-checklist.mjs",
-              "line": 7,
+              "line": 6,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -32286,49 +32384,42 @@
               "rule": "dangerous-module",
               "severity": "medium",
               "file": "scripts/doctor.mjs",
-              "line": 22,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/guard-bench-leak.mjs",
-              "line": 12,
+              "line": 6,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
               "rule": "dynamic-import-literal",
               "severity": "low",
               "file": "lib/fl-bash-row.js",
-              "line": 78,
+              "line": 53,
               "detail": "动态 import() 固定路径 @deepseek-ai/schemastery"
             },
             {
               "rule": "dynamic-import-literal",
               "severity": "low",
               "file": "lib/row-overrides.js",
-              "line": 139,
+              "line": 107,
               "detail": "动态 import() 固定路径 @deepseek-ai/dsh-app-boot"
             },
             {
               "rule": "dynamic-import-literal",
               "severity": "low",
               "file": "lib/row-overrides.js",
-              "line": 143,
+              "line": 111,
               "detail": "动态 import() 固定路径 node:path"
             },
             {
               "rule": "dynamic-import-literal",
               "severity": "low",
               "file": "scripts/doctor.mjs",
-              "line": 345,
+              "line": 362,
               "detail": "动态 import() 固定路径 node:crypto"
             },
             {
               "rule": "dynamic-import-literal",
               "severity": "low",
               "file": "scripts/doctor.mjs",
-              "line": 377,
+              "line": 391,
               "detail": "动态 import() 固定路径 ./migrate-legacy-preset-ids.mjs"
             }
           ],
@@ -32340,7 +32431,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:57.584Z",
+        "lastVerifiedAt": "2026-12-09T20:31:15.161Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -32349,7 +32440,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:27:57.584Z"
+          "scannedAt": "2026-12-09T20:31:15.161Z"
         }
       },
       "resource": {
@@ -32360,7 +32451,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:27:57.584Z"
+        "scannedAt": "2026-12-09T20:31:15.161Z"
       }
     },
     "kingcharleslzy-ai/dsh-purge": {
@@ -33499,11 +33590,11 @@
       "resource": null
     },
     "SAOS-3624/dsh-video-storyboard": {
-      "pushedAt": "2026-12-06T16:02:51Z",
-      "scannedAt": "2026-12-06T16:19:50.623Z",
+      "pushedAt": "2026-12-09T15:08:13Z",
+      "scannedAt": "2026-12-09T20:30:37.317Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-06T16:19:50.623Z",
+        "scannedAt": "2026-12-09T20:30:37.317Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -33657,7 +33748,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-06T16:19:50.623Z",
+        "lastVerifiedAt": "2026-12-09T20:30:37.317Z",
         "resource": {
           "weight": "medium",
           "hotPathHooks": [],
@@ -33668,7 +33759,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-06T16:19:50.623Z"
+          "scannedAt": "2026-12-09T20:30:37.317Z"
         }
       },
       "resource": {
@@ -33681,15 +33772,15 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-06T16:19:50.623Z"
+        "scannedAt": "2026-12-09T20:30:37.317Z"
       }
     },
     "oceanbase/powercontext": {
-      "pushedAt": "2026-12-09T01:23:35Z",
-      "scannedAt": "2026-12-09T05:27:09.534Z",
+      "pushedAt": "2026-12-09T16:01:29Z",
+      "scannedAt": "2026-12-09T20:29:54.199Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:09.534Z",
+        "scannedAt": "2026-12-09T20:29:54.199Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -33747,7 +33838,7 @@
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "src/powercontext/cli/dsh_config.mjs",
-              "line": 176,
+              "line": 146,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
@@ -33801,7 +33892,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:09.534Z",
+        "lastVerifiedAt": "2026-12-09T20:29:54.199Z",
         "resource": null
       },
       "resource": null
@@ -34187,11 +34278,11 @@
       "resource": null
     },
     "ccch1mneyyy/dsh-Go": {
-      "pushedAt": "2026-12-09T05:25:31Z",
-      "scannedAt": "2026-12-09T05:26:41.732Z",
+      "pushedAt": "2026-12-09T20:23:08Z",
+      "scannedAt": "2026-12-09T20:29:06.445Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:41.732Z",
+        "scannedAt": "2026-12-09T20:29:06.445Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -34345,17 +34436,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:41.732Z",
+        "lastVerifiedAt": "2026-12-09T20:29:06.445Z",
         "resource": null
       },
       "resource": null
     },
     "huaguoxingkong/dsh-prompt-rewriter": {
-      "pushedAt": "2026-11-28T11:52:24Z",
-      "scannedAt": "2026-11-28T18:47:58.479Z",
+      "pushedAt": "2026-12-09T16:45:53Z",
+      "scannedAt": "2026-12-09T20:31:07.788Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-11-28T18:47:58.479Z",
+        "scannedAt": "2026-12-09T20:31:07.788Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -34390,7 +34481,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-11-28T18:47:58.479Z",
+        "lastVerifiedAt": "2026-12-09T20:31:07.788Z",
         "resource": {
           "weight": "medium",
           "hotPathHooks": [],
@@ -34399,7 +34490,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-11-28T18:47:58.479Z"
+          "scannedAt": "2026-12-09T20:31:07.788Z"
         }
       },
       "resource": {
@@ -34410,7 +34501,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-11-28T18:47:58.479Z"
+        "scannedAt": "2026-12-09T20:31:07.788Z"
       }
     },
     "op7418/dsh-guizang-design": {
@@ -35511,11 +35602,11 @@
       }
     },
     "iJetLi/dsh-providers-hub": {
-      "pushedAt": "2026-12-09T04:22:15Z",
-      "scannedAt": "2026-12-09T05:28:02.960Z",
+      "pushedAt": "2026-12-09T14:58:35Z",
+      "scannedAt": "2026-12-09T20:31:32.978Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:02.960Z",
+        "scannedAt": "2026-12-09T20:31:32.978Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -35592,17 +35683,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:02.960Z",
+        "lastVerifiedAt": "2026-12-09T20:31:32.978Z",
         "resource": null
       },
       "resource": null
     },
     "yjl9903/AnimeGarden": {
-      "pushedAt": "2026-12-09T00:53:38Z",
-      "scannedAt": "2026-12-09T05:27:14.411Z",
+      "pushedAt": "2026-12-09T19:52:15Z",
+      "scannedAt": "2026-12-09T20:30:04.503Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:14.411Z",
+        "scannedAt": "2026-12-09T20:30:04.503Z",
         "confidence": 70,
         "security": {
           "level": "pass",
@@ -35623,17 +35714,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:14.411Z",
+        "lastVerifiedAt": "2026-12-09T20:30:04.503Z",
         "resource": null
       },
       "resource": null
     },
     "poco-ai/Agentero": {
-      "pushedAt": "2026-12-08T19:16:41Z",
-      "scannedAt": "2026-12-08T20:12:44.309Z",
+      "pushedAt": "2026-12-09T15:37:15Z",
+      "scannedAt": "2026-12-09T20:29:45.736Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:44.309Z",
+        "scannedAt": "2026-12-09T20:29:45.736Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -35773,7 +35864,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:44.309Z",
+        "lastVerifiedAt": "2026-12-09T20:29:45.736Z",
         "resource": null
       },
       "resource": null
@@ -35966,11 +36057,11 @@
       "resource": null
     },
     "regrevia/Envoy": {
-      "pushedAt": "2026-12-08T08:56:59Z",
-      "scannedAt": "2026-12-08T20:13:48.835Z",
+      "pushedAt": "2026-12-09T10:00:41Z",
+      "scannedAt": "2026-12-09T20:31:12.721Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:48.835Z",
+        "scannedAt": "2026-12-09T20:31:12.721Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -36124,7 +36215,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:48.835Z",
+        "lastVerifiedAt": "2026-12-09T20:31:12.721Z",
         "resource": null
       },
       "resource": null
@@ -36327,11 +36418,11 @@
       }
     },
     "GDWhisper/dsh-ntr": {
-      "pushedAt": "2026-12-08T17:16:39Z",
-      "scannedAt": "2026-12-08T20:14:21.429Z",
+      "pushedAt": "2026-12-09T17:47:35Z",
+      "scannedAt": "2026-12-09T20:31:57.588Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:14:21.429Z",
+        "scannedAt": "2026-12-09T20:31:57.588Z",
         "confidence": 70,
         "security": {
           "level": "pass",
@@ -36344,7 +36435,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:14:21.429Z",
+        "lastVerifiedAt": "2026-12-09T20:31:57.588Z",
         "resource": null
       },
       "resource": null
@@ -36910,11 +37001,11 @@
       }
     },
     "diqierjia/StrataGate-AgentMemory": {
-      "pushedAt": "2026-12-09T04:47:18Z",
-      "scannedAt": "2026-12-09T05:28:20.523Z",
+      "pushedAt": "2026-12-09T11:02:47Z",
+      "scannedAt": "2026-12-09T20:32:22.541Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:20.523Z",
+        "scannedAt": "2026-12-09T20:32:22.541Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -37068,7 +37159,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:20.523Z",
+        "lastVerifiedAt": "2026-12-09T20:32:22.541Z",
         "resource": null
       },
       "resource": null
@@ -37340,11 +37431,11 @@
       }
     },
     "yikart/AiToEarn": {
-      "pushedAt": "2026-12-08T08:40:15Z",
-      "scannedAt": "2026-12-08T20:12:21.721Z",
+      "pushedAt": "2026-12-09T08:27:38Z",
+      "scannedAt": "2026-12-09T20:29:12.435Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:12:21.721Z",
+        "scannedAt": "2026-12-09T20:29:12.435Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -37470,7 +37561,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:12:21.721Z",
+        "lastVerifiedAt": "2026-12-09T20:29:12.435Z",
         "resource": null
       },
       "resource": null
@@ -37713,11 +37804,11 @@
       }
     },
     "dataelement/bisheng": {
-      "pushedAt": "2026-12-09T04:58:14Z",
-      "scannedAt": "2026-12-09T05:26:49.531Z",
+      "pushedAt": "2026-12-09T20:06:33Z",
+      "scannedAt": "2026-12-09T20:29:22.986Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:49.531Z",
+        "scannedAt": "2026-12-09T20:29:22.986Z",
         "confidence": 15,
         "security": {
           "level": "danger",
@@ -37808,17 +37899,17 @@
           "applyEntry": false,
           "buildStatus": "passing"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:49.531Z",
+        "lastVerifiedAt": "2026-12-09T20:29:22.986Z",
         "resource": null
       },
       "resource": null
     },
     "Tranquillitatis-Lab/dsh-live-compact": {
-      "pushedAt": "2026-12-08T09:10:36Z",
-      "scannedAt": "2026-12-08T20:13:39.123Z",
+      "pushedAt": "2026-12-09T06:39:22Z",
+      "scannedAt": "2026-12-09T20:30:58.983Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:39.123Z",
+        "scannedAt": "2026-12-09T20:30:58.983Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -37902,7 +37993,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:39.123Z",
+        "lastVerifiedAt": "2026-12-09T20:30:58.983Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -37911,7 +38002,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-08T20:13:39.123Z"
+          "scannedAt": "2026-12-09T20:30:58.983Z"
         }
       },
       "resource": {
@@ -37922,7 +38013,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-08T20:13:39.123Z"
+        "scannedAt": "2026-12-09T20:30:58.983Z"
       }
     },
     "realMisakaMikoto/dsh-purge": {
@@ -38523,11 +38614,11 @@
       }
     },
     "webkubor/dsh-bloom-theme": {
-      "pushedAt": "2026-12-08T04:35:57Z",
-      "scannedAt": "2026-12-08T07:31:51.458Z",
+      "pushedAt": "2026-12-09T15:35:43Z",
+      "scannedAt": "2026-12-09T20:31:06.044Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T07:31:51.458Z",
+        "scannedAt": "2026-12-09T20:31:06.044Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -38653,7 +38744,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T07:31:51.458Z",
+        "lastVerifiedAt": "2026-12-09T20:31:06.044Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -38662,7 +38753,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-08T07:31:51.458Z"
+          "scannedAt": "2026-12-09T20:31:06.044Z"
         }
       },
       "resource": {
@@ -38673,15 +38764,15 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-08T07:31:51.458Z"
+        "scannedAt": "2026-12-09T20:31:06.044Z"
       }
     },
     "fourzkw/dsh-drawai": {
-      "pushedAt": "2026-12-07T14:18:33Z",
-      "scannedAt": "2026-12-07T21:40:42.849Z",
+      "pushedAt": "2026-12-09T15:44:17Z",
+      "scannedAt": "2026-12-09T20:30:17.152Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T21:40:42.849Z",
+        "scannedAt": "2026-12-09T20:30:17.152Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -38821,7 +38912,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T21:40:42.849Z",
+        "lastVerifiedAt": "2026-12-09T20:30:17.152Z",
         "resource": null
       },
       "resource": null
@@ -38988,11 +39079,11 @@
       }
     },
     "tw93/Mole": {
-      "pushedAt": "2026-12-09T02:41:04Z",
-      "scannedAt": "2026-12-09T05:26:40.799Z",
+      "pushedAt": "2026-12-09T16:57:07Z",
+      "scannedAt": "2026-12-09T20:29:04.306Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:40.799Z",
+        "scannedAt": "2026-12-09T20:29:04.306Z",
         "confidence": 55,
         "security": {
           "level": "pass",
@@ -39005,17 +39096,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:40.799Z",
+        "lastVerifiedAt": "2026-12-09T20:29:04.306Z",
         "resource": null
       },
       "resource": null
     },
     "openBitFun/OpenBitFun": {
-      "pushedAt": "2026-12-09T04:41:10Z",
-      "scannedAt": "2026-12-09T05:26:56.966Z",
+      "pushedAt": "2026-12-09T13:56:26Z",
+      "scannedAt": "2026-12-09T20:29:35.412Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:56.966Z",
+        "scannedAt": "2026-12-09T20:29:35.412Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -39169,7 +39260,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:56.966Z",
+        "lastVerifiedAt": "2026-12-09T20:29:35.412Z",
         "resource": null
       },
       "resource": null
@@ -39431,11 +39522,11 @@
       }
     },
     "AIpRoBuilder/FlowX": {
-      "pushedAt": "2026-12-07T08:01:17Z",
-      "scannedAt": "2026-12-07T21:41:28.795Z",
+      "pushedAt": "2026-12-09T06:31:52Z",
+      "scannedAt": "2026-12-09T20:31:00.326Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-07T21:41:28.795Z",
+        "scannedAt": "2026-12-09T20:31:00.326Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -39463,17 +39554,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-07T21:41:28.795Z",
+        "lastVerifiedAt": "2026-12-09T20:31:00.326Z",
         "resource": null
       },
       "resource": null
     },
     "nexu-io/openmotion": {
-      "pushedAt": "2026-12-09T04:42:25Z",
-      "scannedAt": "2026-12-09T05:26:45.875Z",
+      "pushedAt": "2026-12-09T18:45:39Z",
+      "scannedAt": "2026-12-09T20:29:15.963Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:45.875Z",
+        "scannedAt": "2026-12-09T20:29:15.963Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -39613,17 +39704,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:45.875Z",
+        "lastVerifiedAt": "2026-12-09T20:29:15.963Z",
         "resource": null
       },
       "resource": null
     },
     "kunkundi/crossdesk": {
-      "pushedAt": "2026-12-09T04:32:46Z",
-      "scannedAt": "2026-12-09T05:26:46.952Z",
+      "pushedAt": "2026-12-09T20:17:45Z",
+      "scannedAt": "2026-12-09T20:29:18.899Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:46.952Z",
+        "scannedAt": "2026-12-09T20:29:18.899Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -39679,7 +39770,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:46.952Z",
+        "lastVerifiedAt": "2026-12-09T20:29:18.899Z",
         "resource": null
       },
       "resource": null
@@ -40108,11 +40199,11 @@
       }
     },
     "Burns1028/moa-plus": {
-      "pushedAt": "2026-12-09T05:25:01Z",
-      "scannedAt": "2026-12-09T05:27:40.308Z",
+      "pushedAt": "2026-12-09T05:28:09Z",
+      "scannedAt": "2026-12-09T20:30:43.386Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:40.308Z",
+        "scannedAt": "2026-12-09T20:30:43.386Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -40210,7 +40301,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:40.308Z",
+        "lastVerifiedAt": "2026-12-09T20:30:43.386Z",
         "resource": null
       },
       "resource": null
@@ -40848,15 +40939,22 @@
       "resource": null
     },
     "topmindspace/dsh-super-kanban": {
-      "pushedAt": "2026-12-09T01:11:53Z",
-      "scannedAt": "2026-12-09T05:28:12.236Z",
+      "pushedAt": "2026-12-09T11:22:48Z",
+      "scannedAt": "2026-12-09T20:32:00.296Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:12.236Z",
+        "scannedAt": "2026-12-09T20:32:00.296Z",
         "confidence": 55,
         "security": {
           "level": "warn",
           "findings": [
+            {
+              "rule": "dynamic-import-dynamic",
+              "severity": "medium",
+              "file": "scripts/bench-single-card.mjs",
+              "line": 15,
+              "detail": "import() 参数为运行时表达式，路径不可静态审计"
+            },
             {
               "rule": "dangerous-module",
               "severity": "medium",
@@ -40880,7 +40978,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:12.236Z",
+        "lastVerifiedAt": "2026-12-09T20:32:00.296Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -40889,7 +40987,7 @@
           "hasCommands": false,
           "dashboards": 1,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:28:12.236Z"
+          "scannedAt": "2026-12-09T20:32:00.296Z"
         }
       },
       "resource": {
@@ -40900,7 +40998,7 @@
         "hasCommands": false,
         "dashboards": 1,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:28:12.236Z"
+        "scannedAt": "2026-12-09T20:32:00.296Z"
       }
     },
     "oneclickvirt/ecs": {
@@ -41504,11 +41602,11 @@
       "resource": null
     },
     "Soren-ABT/dsh-knowledge": {
-      "pushedAt": "2026-11-24T16:46:26Z",
-      "scannedAt": "2026-11-24T17:28:54.128Z",
+      "pushedAt": "2026-12-09T08:09:58Z",
+      "scannedAt": "2026-12-09T20:32:22.004Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-11-24T17:28:54.128Z",
+        "scannedAt": "2026-12-09T20:32:22.004Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -41533,6 +41631,27 @@
               "file": "scripts/audit-production.mjs",
               "line": 4,
               "detail": "静态引入 node:child_process（工具链脚本）"
+            },
+            {
+              "rule": "dangerous-module",
+              "severity": "medium",
+              "file": "scripts/benchmark-vector-memory.mjs",
+              "line": 3,
+              "detail": "静态引入 node:child_process（工具链脚本）"
+            },
+            {
+              "rule": "dynamic-import-dynamic",
+              "severity": "medium",
+              "file": "scripts/benchmark-vector-memory.mjs",
+              "line": 16,
+              "detail": "import() 参数为运行时表达式，路径不可静态审计"
+            },
+            {
+              "rule": "dynamic-import-dynamic",
+              "severity": "medium",
+              "file": "scripts/benchmark-vector-memory.mjs",
+              "line": 55,
+              "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dangerous-module",
@@ -41605,6 +41724,13 @@
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "scripts/benchmark-vector-memory.mjs",
+              "line": 52,
+              "detail": "动态 import() 固定路径 esbuild"
+            },
+            {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "scripts/smoke-mineru-managed.mjs",
@@ -41619,7 +41745,7 @@
               "detail": "动态 import() 固定路径 pdf-parse"
             }
           ],
-          "scannedFiles": 17
+          "scannedFiles": 18
         },
         "health": {
           "manifestValid": true,
@@ -41627,7 +41753,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-11-24T17:28:54.128Z",
+        "lastVerifiedAt": "2026-12-09T20:32:22.004Z",
         "resource": null
       },
       "resource": null
@@ -41801,11 +41927,11 @@
       }
     },
     "bruc3van/awesome-dsh-plugin-pro": {
-      "pushedAt": "2026-12-09T03:26:19Z",
-      "scannedAt": "2026-12-09T05:27:38.229Z",
+      "pushedAt": "2026-12-09T11:34:04Z",
+      "scannedAt": "2026-12-09T20:30:42.992Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:38.229Z",
+        "scannedAt": "2026-12-09T20:30:42.992Z",
         "confidence": 30,
         "security": {
           "level": "warn",
@@ -41924,17 +42050,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:38.229Z",
+        "lastVerifiedAt": "2026-12-09T20:30:42.992Z",
         "resource": null
       },
       "resource": null
     },
     "vshulcz/deja-vu": {
-      "pushedAt": "2026-12-09T01:30:26Z",
-      "scannedAt": "2026-12-09T05:27:10.911Z",
+      "pushedAt": "2026-12-09T20:24:48Z",
+      "scannedAt": "2026-12-09T20:29:59.823Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:10.911Z",
+        "scannedAt": "2026-12-09T20:29:59.823Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -42074,7 +42200,7 @@
           "applyEntry": false,
           "buildStatus": "passing"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:10.911Z",
+        "lastVerifiedAt": "2026-12-09T20:29:59.823Z",
         "resource": {
           "weight": "heavy",
           "hotPathHooks": [
@@ -42089,7 +42215,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:27:10.911Z"
+          "scannedAt": "2026-12-09T20:29:59.823Z"
         }
       },
       "resource": {
@@ -42106,15 +42232,15 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:27:10.911Z"
+        "scannedAt": "2026-12-09T20:29:59.823Z"
       }
     },
     "WNLUO/dsh-mobile-plugin": {
-      "pushedAt": "2026-12-08T19:57:24Z",
-      "scannedAt": "2026-12-08T20:13:12.239Z",
+      "pushedAt": "2026-12-09T17:00:54Z",
+      "scannedAt": "2026-12-09T20:30:19.471Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:12.239Z",
+        "scannedAt": "2026-12-09T20:30:19.471Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -42233,7 +42359,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:12.239Z",
+        "lastVerifiedAt": "2026-12-09T20:30:19.471Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -42242,7 +42368,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-08T20:13:12.239Z"
+          "scannedAt": "2026-12-09T20:30:19.471Z"
         }
       },
       "resource": {
@@ -42253,7 +42379,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-08T20:13:12.239Z"
+        "scannedAt": "2026-12-09T20:30:19.471Z"
       }
     },
     "Contexera/dsh-agent-team": {
@@ -42344,11 +42470,11 @@
       "resource": null
     },
     "chenkezhen480/dsh-world": {
-      "pushedAt": "2026-12-09T01:15:35Z",
-      "scannedAt": "2026-12-09T05:27:33.543Z",
+      "pushedAt": "2026-12-09T08:30:37Z",
+      "scannedAt": "2026-12-09T20:30:37.730Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:33.543Z",
+        "scannedAt": "2026-12-09T20:30:37.730Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -42418,7 +42544,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:33.543Z",
+        "lastVerifiedAt": "2026-12-09T20:30:37.730Z",
         "resource": null
       },
       "resource": null
@@ -42614,11 +42740,11 @@
       }
     },
     "EricWang1358/dsh-web-studyhub": {
-      "pushedAt": "2026-12-08T13:43:59Z",
-      "scannedAt": "2026-12-08T20:14:08.567Z",
+      "pushedAt": "2026-12-09T20:28:08Z",
+      "scannedAt": "2026-12-09T20:31:39.961Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:14:08.567Z",
+        "scannedAt": "2026-12-09T20:31:39.961Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -42772,7 +42898,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:14:08.567Z",
+        "lastVerifiedAt": "2026-12-09T20:31:39.961Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -42781,7 +42907,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-08T20:14:08.567Z"
+          "scannedAt": "2026-12-09T20:31:39.961Z"
         }
       },
       "resource": {
@@ -42792,7 +42918,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-08T20:14:08.567Z"
+        "scannedAt": "2026-12-09T20:31:39.961Z"
       }
     },
     "ai-timon/timon": {
@@ -43097,11 +43223,11 @@
       "resource": null
     },
     "Jestions-dev/dsh-download-server": {
-      "pushedAt": "2026-12-09T04:11:55Z",
-      "scannedAt": "2026-12-09T05:27:43.195Z",
+      "pushedAt": "2026-12-09T15:16:54Z",
+      "scannedAt": "2026-12-09T20:30:47.731Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:43.195Z",
+        "scannedAt": "2026-12-09T20:30:47.731Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -43136,7 +43262,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:43.195Z",
+        "lastVerifiedAt": "2026-12-09T20:30:47.731Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -43145,7 +43271,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:27:43.195Z"
+          "scannedAt": "2026-12-09T20:30:47.731Z"
         }
       },
       "resource": {
@@ -43156,15 +43282,15 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:27:43.195Z"
+        "scannedAt": "2026-12-09T20:30:47.731Z"
       }
     },
     "mochi-fish/dsh-fish": {
-      "pushedAt": "2026-12-08T12:30:35Z",
-      "scannedAt": "2026-12-08T20:13:57.822Z",
+      "pushedAt": "2026-12-09T16:21:00Z",
+      "scannedAt": "2026-12-09T20:31:33.299Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:13:57.822Z",
+        "scannedAt": "2026-12-09T20:31:33.299Z",
         "confidence": 55,
         "security": {
           "level": "warn",
@@ -43234,7 +43360,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:13:57.822Z",
+        "lastVerifiedAt": "2026-12-09T20:31:33.299Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -43243,7 +43369,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-08T20:13:57.822Z"
+          "scannedAt": "2026-12-09T20:31:33.299Z"
         }
       },
       "resource": {
@@ -43254,7 +43380,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-08T20:13:57.822Z"
+        "scannedAt": "2026-12-09T20:31:33.299Z"
       }
     },
     "AI4XE/ai4ai": {
@@ -43742,11 +43868,11 @@
       }
     },
     "mvanhorn/last30days-skill": {
-      "pushedAt": "2026-12-08T06:29:35Z",
-      "scannedAt": "2026-12-08T07:30:40.860Z",
+      "pushedAt": "2026-12-09T06:35:59Z",
+      "scannedAt": "2026-12-09T20:29:00.442Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T07:30:40.860Z",
+        "scannedAt": "2026-12-09T20:29:00.441Z",
         "confidence": 55,
         "security": {
           "level": "pass",
@@ -43759,7 +43885,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T07:30:40.860Z",
+        "lastVerifiedAt": "2026-12-09T20:29:00.441Z",
         "resource": null
       },
       "resource": null
@@ -44058,11 +44184,11 @@
       "resource": null
     },
     "Fei-Craft/DS-Bot": {
-      "pushedAt": "2026-12-09T05:21:38Z",
-      "scannedAt": "2026-12-09T05:26:51.457Z",
+      "pushedAt": "2026-12-09T18:33:22Z",
+      "scannedAt": "2026-12-09T20:29:25.649Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:51.457Z",
+        "scannedAt": "2026-12-09T20:29:25.649Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -44216,7 +44342,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:51.457Z",
+        "lastVerifiedAt": "2026-12-09T20:29:25.649Z",
         "resource": null
       },
       "resource": null
@@ -44365,11 +44491,11 @@
       "resource": null
     },
     "regrevia/dsh-unlag": {
-      "pushedAt": "2026-12-09T02:53:35Z",
-      "scannedAt": "2026-12-09T05:28:11.897Z",
+      "pushedAt": "2026-12-09T11:22:51Z",
+      "scannedAt": "2026-12-09T20:31:59.440Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:11.896Z",
+        "scannedAt": "2026-12-09T20:31:59.440Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -44446,7 +44572,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:11.896Z",
+        "lastVerifiedAt": "2026-12-09T20:31:59.440Z",
         "resource": null
       },
       "resource": null
@@ -44634,11 +44760,11 @@
       }
     },
     "fb0sh/dsh-pentester": {
-      "pushedAt": "2026-12-09T04:39:20Z",
-      "scannedAt": "2026-12-09T05:28:19.608Z",
+      "pushedAt": "2026-12-09T15:29:39Z",
+      "scannedAt": "2026-12-09T20:32:19.681Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:19.608Z",
+        "scannedAt": "2026-12-09T20:32:19.681Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -44659,17 +44785,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:19.608Z",
+        "lastVerifiedAt": "2026-12-09T20:32:19.681Z",
         "resource": null
       },
       "resource": null
     },
     "xing-shuyin/keel": {
-      "pushedAt": "2026-12-09T05:25:39Z",
-      "scannedAt": "2026-12-09T05:27:47.819Z",
+      "pushedAt": "2026-12-09T17:24:55Z",
+      "scannedAt": "2026-12-09T20:30:57.492Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:47.819Z",
+        "scannedAt": "2026-12-09T20:30:57.492Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -44823,7 +44949,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:47.819Z",
+        "lastVerifiedAt": "2026-12-09T20:30:57.492Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -44832,7 +44958,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:27:47.819Z"
+          "scannedAt": "2026-12-09T20:30:57.492Z"
         }
       },
       "resource": {
@@ -44843,15 +44969,15 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:27:47.819Z"
+        "scannedAt": "2026-12-09T20:30:57.492Z"
       }
     },
     "nocobase/nocobase": {
-      "pushedAt": "2026-12-09T05:11:11Z",
-      "scannedAt": "2026-12-09T05:26:45.381Z",
+      "pushedAt": "2026-12-09T15:56:07Z",
+      "scannedAt": "2026-12-09T20:29:17.045Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:45.381Z",
+        "scannedAt": "2026-12-09T20:29:17.045Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -44881,42 +45007,42 @@
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "scripts/check-openapi-app.mjs",
-              "line": 95,
+              "line": 92,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "scripts/check-openapi-app.mjs",
-              "line": 114,
+              "line": 111,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "scripts/check-openapi-app.mjs",
-              "line": 115,
+              "line": 112,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "scripts/check-openapi-app.mjs",
-              "line": 123,
+              "line": 120,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "scripts/check-openapi-app.mjs",
-              "line": 154,
+              "line": 151,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dangerous-module",
               "severity": "medium",
               "file": "scripts/check-openapi.mjs",
-              "line": 17,
+              "line": 7,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -44998,17 +45124,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:45.381Z",
+        "lastVerifiedAt": "2026-12-09T20:29:17.045Z",
         "resource": null
       },
       "resource": null
     },
     "omnimux-ai/omnimux-client": {
-      "pushedAt": "2026-12-08T17:11:19Z",
-      "scannedAt": "2026-12-08T20:14:18.114Z",
+      "pushedAt": "2026-12-09T17:57:42Z",
+      "scannedAt": "2026-12-09T20:31:53.123Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:14:18.114Z",
+        "scannedAt": "2026-12-09T20:31:53.123Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -45162,7 +45288,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:14:18.114Z",
+        "lastVerifiedAt": "2026-12-09T20:31:53.123Z",
         "resource": null
       },
       "resource": null
@@ -45609,11 +45735,11 @@
       }
     },
     "MJ-CJM/DSH-Bot": {
-      "pushedAt": "2026-12-09T03:33:39Z",
-      "scannedAt": "2026-12-09T05:28:15.561Z",
+      "pushedAt": "2026-12-09T16:53:26Z",
+      "scannedAt": "2026-12-09T20:32:13.371Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:15.561Z",
+        "scannedAt": "2026-12-09T20:32:13.371Z",
         "confidence": 30,
         "security": {
           "level": "warn",
@@ -45732,17 +45858,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:15.561Z",
+        "lastVerifiedAt": "2026-12-09T20:32:13.371Z",
         "resource": null
       },
       "resource": null
     },
     "Ebony-Vinyl/dsh-our-free-model": {
-      "pushedAt": "2026-12-09T04:11:24Z",
-      "scannedAt": "2026-12-09T05:26:39.785Z",
+      "pushedAt": "2026-12-09T12:47:28Z",
+      "scannedAt": "2026-12-09T20:29:01.609Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:26:39.785Z",
+        "scannedAt": "2026-12-09T20:29:01.609Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -45896,7 +46022,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:26:39.785Z",
+        "lastVerifiedAt": "2026-12-09T20:29:01.609Z",
         "resource": {
           "weight": "medium",
           "hotPathHooks": [],
@@ -45905,7 +46031,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:26:39.785Z"
+          "scannedAt": "2026-12-09T20:29:01.609Z"
         }
       },
       "resource": {
@@ -45916,7 +46042,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:26:39.785Z"
+        "scannedAt": "2026-12-09T20:29:01.609Z"
       }
     },
     "Ebony-Vinyl/EAC-Desktop": {
@@ -46492,35 +46618,12 @@
         "scannedAt": "2026-11-29T23:57:07.143Z"
       }
     },
-    "rogersgalih80/plugin-boutique-carbon-electra": {
-      "pushedAt": "2026-11-28T18:29:17Z",
-      "scannedAt": "2026-11-30T21:10:02.671Z",
-      "verification": {
-        "status": "verified",
-        "scannedAt": "2026-11-30T21:10:02.671Z",
-        "confidence": 55,
-        "security": {
-          "level": "pass",
-          "findings": [],
-          "scannedFiles": 0
-        },
-        "health": {
-          "manifestValid": false,
-          "dshBundleDeclared": false,
-          "applyEntry": false,
-          "buildStatus": "unknown"
-        },
-        "lastVerifiedAt": "2026-11-30T21:10:02.671Z",
-        "resource": null
-      },
-      "resource": null
-    },
     "ChisaAlter/Wisle": {
-      "pushedAt": "2026-12-09T00:20:44Z",
-      "scannedAt": "2026-12-09T05:28:06.636Z",
+      "pushedAt": "2026-12-09T18:35:52Z",
+      "scannedAt": "2026-12-09T20:31:44.215Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:28:06.636Z",
+        "scannedAt": "2026-12-09T20:31:44.215Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -46667,7 +46770,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:28:06.636Z",
+        "lastVerifiedAt": "2026-12-09T20:31:44.215Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -46676,7 +46779,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-09T05:28:06.636Z"
+          "scannedAt": "2026-12-09T20:31:44.215Z"
         }
       },
       "resource": {
@@ -46687,7 +46790,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-09T05:28:06.636Z"
+        "scannedAt": "2026-12-09T20:31:44.215Z"
       }
     },
     "meka-im/google-trends-for-agent": {
@@ -46743,11 +46846,11 @@
       "resource": null
     },
     "keli-wen/cospan": {
-      "pushedAt": "2026-12-08T15:05:49Z",
-      "scannedAt": "2026-12-08T20:14:01.750Z",
+      "pushedAt": "2026-12-09T16:58:55Z",
+      "scannedAt": "2026-12-09T20:31:35.874Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:14:01.750Z",
+        "scannedAt": "2026-12-09T20:31:35.874Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -46824,7 +46927,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:14:01.750Z",
+        "lastVerifiedAt": "2026-12-09T20:31:35.874Z",
         "resource": null
       },
       "resource": null
@@ -47084,11 +47187,11 @@
       "resource": null
     },
     "renjiegod/godbot": {
-      "pushedAt": "2026-12-08T14:33:25Z",
-      "scannedAt": "2026-12-08T20:14:19.857Z",
+      "pushedAt": "2026-12-09T16:31:37Z",
+      "scannedAt": "2026-12-09T20:31:55.879Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-08T20:14:19.857Z",
+        "scannedAt": "2026-12-09T20:31:55.879Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -47242,7 +47345,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-08T20:14:19.857Z",
+        "lastVerifiedAt": "2026-12-09T20:31:55.879Z",
         "resource": null
       },
       "resource": null
@@ -47330,11 +47433,11 @@
       }
     },
     "Mt-Youya/dsh-plugins": {
-      "pushedAt": "2026-11-25T06:33:22Z",
-      "scannedAt": "2026-12-04T07:44:43.688Z",
+      "pushedAt": "2026-12-09T09:36:01Z",
+      "scannedAt": "2026-12-09T20:32:07.046Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-04T07:44:43.688Z",
+        "scannedAt": "2026-12-09T20:32:07.046Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -47397,7 +47500,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-04T07:44:43.688Z",
+        "lastVerifiedAt": "2026-12-09T20:32:07.046Z",
         "resource": null
       },
       "resource": null
@@ -47463,11 +47566,11 @@
       }
     },
     "openartifactsai/open-artifacts": {
-      "pushedAt": "2026-12-09T01:12:12Z",
-      "scannedAt": "2026-12-09T05:27:15.183Z",
+      "pushedAt": "2026-12-09T18:58:43Z",
+      "scannedAt": "2026-12-09T20:30:02.965Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-09T05:27:15.183Z",
+        "scannedAt": "2026-12-09T20:30:02.965Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -47621,7 +47724,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-09T05:27:15.183Z",
+        "lastVerifiedAt": "2026-12-09T20:30:02.965Z",
         "resource": null
       },
       "resource": null
@@ -48254,6 +48357,29 @@
         "scannedFiles": 1,
         "scannedAt": "2026-12-09T05:28:21.934Z"
       }
+    },
+    "QuestMeet/questmeet-skill": {
+      "pushedAt": "2026-11-30T15:35:36Z",
+      "scannedAt": "2026-12-09T20:32:20.866Z",
+      "verification": {
+        "status": "verified",
+        "scannedAt": "2026-12-09T20:32:20.866Z",
+        "confidence": 70,
+        "security": {
+          "level": "pass",
+          "findings": [],
+          "scannedFiles": 0
+        },
+        "health": {
+          "manifestValid": true,
+          "dshBundleDeclared": false,
+          "applyEntry": false,
+          "buildStatus": "unknown"
+        },
+        "lastVerifiedAt": "2026-12-09T20:32:20.866Z",
+        "resource": null
+      },
+      "resource": null
     }
   }
 }
