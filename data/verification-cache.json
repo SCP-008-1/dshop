@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:45:47.684Z",
+  "updatedAt": "2026-12-27T00:32:30.844Z",
   "entries": {
     "volcengine/OpenViking": {
       "pushedAt": "2026-12-26T14:45:53Z",
@@ -771,12 +771,12 @@
       "resource": null
     },
     "awesome-dsh-plugin/awesome-dsh-plugin": {
-      "pushedAt": "2026-12-26T19:56:12Z",
-      "scannedAt": "2026-12-26T20:44:05.339Z",
+      "pushedAt": "2026-12-26T22:52:41Z",
+      "scannedAt": "2026-12-27T00:30:49.570Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:05.339Z",
-        "confidence": 45,
+        "scannedAt": "2026-12-27T00:30:49.570Z",
+        "confidence": 30,
         "security": {
           "level": "warn",
           "findings": [
@@ -786,20 +786,6 @@
               "file": "scripts/added-dates.test.mjs",
               "line": 3,
               "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/build-site.mjs",
-              "line": 15,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/card-install-command.test.mjs",
-              "line": 4,
-              "detail": "静态引入 node:vm（工具链脚本）"
             },
             {
               "rule": "dangerous-module",
@@ -825,111 +811,27 @@
             {
               "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/build-index.mjs",
-              "line": 53,
-              "detail": "硬编码外联地址 awesome-dsh-plugin.com（非生态白名单域）"
+              "file": "scripts/entries-path.test.mjs",
+              "line": 61,
+              "detail": "硬编码外联地址 evil.example（非生态白名单域）"
             },
             {
-              "rule": "external-endpoint",
+              "rule": "dynamic-import-literal",
               "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 28,
-              "detail": "硬编码外联地址 awesome-dsh-plugin.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 463,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 469,
-              "detail": "硬编码外联地址 creativecommons.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 478,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 889,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 1034,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 1041,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 1099,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 1110,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 1120,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 1253,
-              "detail": "硬编码外联地址 dshmarket.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 1351,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/build-site.mjs",
-              "line": 1360,
-              "detail": "硬编码外联地址 schema.org（非生态白名单域）"
+              "file": "scripts/probe-capabilities.mjs",
+              "line": 86,
+              "detail": "动态 import() 固定路径 dsh-trust-check"
             }
           ],
           "scannedFiles": 30
         },
         "health": {
-          "manifestValid": true,
+          "manifestValid": false,
           "dshBundleDeclared": false,
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:05.339Z",
+        "lastVerifiedAt": "2026-12-27T00:30:49.570Z",
         "resource": null
       },
       "resource": null
@@ -2368,63 +2270,21 @@
       "resource": null
     },
     "strukto-ai/mirage": {
-      "pushedAt": "2026-12-26T14:40:23Z",
-      "scannedAt": "2026-12-26T16:11:14.267Z",
+      "pushedAt": "2026-12-27T00:28:43Z",
+      "scannedAt": "2026-12-27T00:31:11.674Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:11:14.267Z",
-        "confidence": 5,
+        "scannedAt": "2026-12-27T00:31:11.674Z",
+        "confidence": 30,
         "security": {
-          "level": "danger",
+          "level": "warn",
           "findings": [
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "world/typescript/scripts/build.mjs",
-              "line": 16,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "typescript/packages/core/scripts/embed-rs.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "typescript/packages/core/scripts/optimize-wasm.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "typescript/packages/core/scripts/worker-wasm.mjs",
-              "line": 3,
-              "detail": "静态引入 node:worker_threads（运行时代码）"
-            },
             {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "integ/interrupt/serve.mjs",
               "line": 5,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "typescript/packages/core/scripts/embed-rs.mjs",
-              "line": 153,
-              "detail": "动态 import() 固定路径 ./optimize-wasm.mjs"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "typescript/packages/core/scripts/embed-worker.mjs",
-              "line": 35,
-              "detail": "硬编码外联地址 mirage.invalid（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
@@ -2435,7 +2295,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:11:14.267Z",
+        "lastVerifiedAt": "2026-12-27T00:31:11.674Z",
         "resource": null
       },
       "resource": null
@@ -3462,12 +3322,12 @@
       "resource": null
     },
     "bowenliang123/dsh-context": {
-      "pushedAt": "2026-12-26T09:50:55Z",
-      "scannedAt": "2026-12-26T16:11:10.266Z",
+      "pushedAt": "2026-12-26T23:59:45Z",
+      "scannedAt": "2026-12-27T00:31:02.686Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:11:10.266Z",
-        "confidence": 45,
+        "scannedAt": "2026-12-27T00:31:02.685Z",
+        "confidence": 30,
         "security": {
           "level": "warn",
           "findings": [
@@ -3495,77 +3355,7 @@
             {
               "rule": "dangerous-module",
               "severity": "medium",
-              "file": "scripts/watch.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/web.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/memory-bench/fleet.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/memory-bench/host.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/memory-bench/host.mjs",
-              "line": 25,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/memory-bench/host.mjs",
-              "line": 40,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/memory-bench/host.mjs",
-              "line": 193,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/memory-bench/paired.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
               "file": "scripts/memory-bench/prepare.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/memory-bench/run.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/memory-bench/webServer.mjs",
               "line": 1,
               "detail": "静态引入 node:child_process（工具链脚本）"
             }
@@ -3573,22 +3363,22 @@
           "scannedFiles": 18
         },
         "health": {
-          "manifestValid": true,
+          "manifestValid": false,
           "dshBundleDeclared": false,
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:11:10.266Z",
+        "lastVerifiedAt": "2026-12-27T00:31:02.685Z",
         "resource": null
       },
       "resource": null
     },
     "agentrq/agentrq": {
-      "pushedAt": "2026-12-26T20:26:08Z",
-      "scannedAt": "2026-12-26T20:44:47.855Z",
+      "pushedAt": "2026-12-27T00:28:25Z",
+      "scannedAt": "2026-12-27T00:31:33.247Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:47.855Z",
+        "scannedAt": "2026-12-27T00:31:33.247Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -3599,20 +3389,6 @@
               "file": "desktop/scripts/copyright.mjs",
               "line": 14,
               "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "qa/lib/backend.mjs",
-              "line": 11,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "frontend/vitest.config.js",
-              "line": 12,
-              "detail": "动态 import() 固定路径 node:fs/promises"
             },
             {
               "rule": "dynamic-import-literal",
@@ -3732,6 +3508,20 @@
               "file": "frontend/src/app.js",
               "line": 91,
               "detail": "动态 import() 固定路径 ./views/HooksView.vue"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "frontend/src/app.js",
+              "line": 92,
+              "detail": "动态 import() 固定路径 ./views/HookNewView.vue"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "frontend/src/app.js",
+              "line": 93,
+              "detail": "动态 import() 固定路径 ./views/HookRegistrationView.vue"
             }
           ],
           "scannedFiles": 30
@@ -3742,7 +3532,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:47.855Z",
+        "lastVerifiedAt": "2026-12-27T00:31:33.247Z",
         "resource": null
       },
       "resource": null
@@ -4851,29 +4641,15 @@
       }
     },
     "xmanrui/dsh-im": {
-      "pushedAt": "2026-12-26T09:51:51Z",
-      "scannedAt": "2026-12-26T16:11:14.916Z",
+      "pushedAt": "2026-12-26T20:44:43Z",
+      "scannedAt": "2026-12-27T00:31:10.761Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:11:14.916Z",
-        "confidence": 45,
+        "scannedAt": "2026-12-27T00:31:10.761Z",
+        "confidence": 30,
         "security": {
           "level": "warn",
           "findings": [
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "bin/dsh-im.mjs",
-              "line": 6,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/verify-injected-context.mjs",
-              "line": 17,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
             {
               "rule": "dangerous-module",
               "severity": "medium",
@@ -4889,27 +4665,6 @@
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/verify-model-setting.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/verify-package.mjs",
-              "line": 330,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/verify-session-channel-logos.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "scripts/verify-session-title-prefix.mjs",
@@ -4917,99 +4672,36 @@
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "poll.mjs",
-              "line": 2,
-              "detail": "动态 import() 固定路径 ./src/channels/email/transports/agent-mail.mjs"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "pollnow.mjs",
-              "line": 2,
-              "detail": "动态 import() 固定路径 ./src/channels/email/transports/agent-mail.mjs"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/probe-telegram-limits.mjs",
-              "line": 28,
-              "detail": "硬编码外联地址 api.telegram.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/probe-telegram-limits.mjs",
-              "line": 36,
-              "detail": "硬编码外联地址 core.telegram.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/probe-telegram-limits.mjs",
-              "line": 41,
-              "detail": "硬编码外联地址 core.telegram.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/probe-telegram-limits.mjs",
-              "line": 46,
-              "detail": "硬编码外联地址 core.telegram.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/probe-telegram-limits.mjs",
-              "line": 51,
-              "detail": "硬编码外联地址 core.telegram.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/probe-telegram-limits.mjs",
-              "line": 56,
-              "detail": "硬编码外联地址 core.telegram.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/probe-telegram-limits.mjs",
-              "line": 61,
-              "detail": "硬编码外联地址 core.telegram.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/probe-telegram-limits.mjs",
-              "line": 66,
-              "detail": "硬编码外联地址 core.telegram.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/probe-telegram-limits.mjs",
-              "line": 361,
-              "detail": "硬编码外联地址 core.telegram.org（非生态白名单域）"
-            },
-            {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "scripts/verify-lan-management.mjs",
               "line": 214,
               "detail": "硬编码外联地址 untrusted.invalid（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/verify-lan-management.mjs",
+              "line": 218,
+              "detail": "硬编码外联地址 untrusted.invalid（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "plugin-src/client/credential-binding.js",
+              "line": 11,
+              "detail": "硬编码外联地址 www.w3.org（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
         },
         "health": {
-          "manifestValid": true,
+          "manifestValid": false,
           "dshBundleDeclared": false,
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:11:14.916Z",
+        "lastVerifiedAt": "2026-12-27T00:31:10.761Z",
         "resource": null
       },
       "resource": null
@@ -5361,12 +5053,12 @@
       "resource": null
     },
     "superdesigndev/treg": {
-      "pushedAt": "2026-12-26T13:59:02Z",
-      "scannedAt": "2026-12-26T16:11:03.690Z",
+      "pushedAt": "2026-12-26T23:47:13Z",
+      "scannedAt": "2026-12-27T00:30:52.907Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:11:03.690Z",
-        "confidence": 30,
+        "scannedAt": "2026-12-27T00:30:52.907Z",
+        "confidence": 20,
         "security": {
           "level": "danger",
           "findings": [
@@ -5376,20 +5068,6 @@
               "file": "frontend/scripts/build-router-marks.mjs",
               "line": 3,
               "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "frontend/src/state/analytics.js",
-              "line": 10,
-              "detail": "硬编码外联地址 eu.i.posthog.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "frontend/src/state/analytics.js",
-              "line": 32,
-              "detail": "硬编码外联地址 widget.intercom.io（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
@@ -5397,31 +5075,13 @@
         "health": {
           "manifestValid": true,
           "dshBundleDeclared": false,
-          "applyEntry": true,
+          "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:11:03.690Z",
-        "resource": {
-          "weight": "light",
-          "hotPathHooks": [],
-          "lifecycleHooks": [],
-          "modelCalls": false,
-          "hasCommands": false,
-          "dashboards": 0,
-          "scannedFiles": 1,
-          "scannedAt": "2026-12-26T16:11:03.690Z"
-        }
+        "lastVerifiedAt": "2026-12-27T00:30:52.907Z",
+        "resource": null
       },
-      "resource": {
-        "weight": "light",
-        "hotPathHooks": [],
-        "lifecycleHooks": [],
-        "modelCalls": false,
-        "hasCommands": false,
-        "dashboards": 0,
-        "scannedFiles": 1,
-        "scannedAt": "2026-12-26T16:11:03.690Z"
-      }
+      "resource": null
     },
     "sandbaseai/sandbase-harness": {
       "pushedAt": "2026-11-29T14:12:59Z",
@@ -6823,12 +6483,12 @@
       "resource": null
     },
     "morluto/rea": {
-      "pushedAt": "2026-12-26T20:42:08Z",
-      "scannedAt": "2026-12-26T20:43:57.072Z",
+      "pushedAt": "2026-12-27T00:29:50Z",
+      "scannedAt": "2026-12-27T00:30:45.313Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:43:57.072Z",
-        "confidence": 45,
+        "scannedAt": "2026-12-27T00:30:45.312Z",
+        "confidence": 30,
         "security": {
           "level": "warn",
           "findings": [
@@ -6837,13 +6497,6 @@
               "severity": "medium",
               "file": "scripts/build-ghidra-nativeaot.mjs",
               "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/build-windows-native.mjs",
-              "line": 4,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -6887,45 +6540,17 @@
               "file": "scripts/generate-skill-metadata.mjs",
               "line": 29,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/pack-build-computer-runtime.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/package-portable-windows.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "scripts/bundle-runtime.mjs",
-              "line": 15,
-              "detail": "动态 import() 固定路径 rolldown"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "scripts/plugin-mcp-launcher.mjs",
-              "line": 46,
-              "detail": "动态 import() 固定路径 ./rea.mjs"
             }
           ],
           "scannedFiles": 30
         },
         "health": {
-          "manifestValid": true,
+          "manifestValid": false,
           "dshBundleDeclared": false,
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:43:57.072Z",
+        "lastVerifiedAt": "2026-12-27T00:30:45.312Z",
         "resource": null
       },
       "resource": null
@@ -10485,12 +10110,12 @@
       }
     },
     "saya-ch/dsh-mobile": {
-      "pushedAt": "2026-12-26T19:38:35Z",
-      "scannedAt": "2026-12-26T20:44:50.624Z",
+      "pushedAt": "2026-12-26T21:46:06Z",
+      "scannedAt": "2026-12-27T00:31:38.243Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:50.624Z",
-        "confidence": 45,
+        "scannedAt": "2026-12-27T00:31:38.243Z",
+        "confidence": 30,
         "security": {
           "level": "warn",
           "findings": [
@@ -10505,13 +10130,6 @@
               "rule": "dangerous-module",
               "severity": "medium",
               "file": "scripts/build-caddy-component.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/build-funnel-host.mjs",
               "line": 1,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
@@ -10551,78 +10169,25 @@
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/check-packed-profile.mjs",
-              "line": 12,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/check-packed-profile.mjs",
-              "line": 15,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/check-packed-profile.mjs",
-              "line": 16,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/check-packed-profile.mjs",
-              "line": 17,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
               "rule": "dangerous-module",
               "severity": "medium",
               "file": "scripts/check-readme-release-links.mjs",
               "line": 22,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/ci-path-classifier.mjs",
-              "line": 1,
               "detail": "静态引入 node:child_process（工具链脚本）"
             }
           ],
           "scannedFiles": 30
         },
         "health": {
-          "manifestValid": true,
+          "manifestValid": false,
           "dshBundleDeclared": false,
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:50.624Z",
-        "resource": {
-          "weight": "light",
-          "hotPathHooks": [],
-          "lifecycleHooks": [],
-          "modelCalls": false,
-          "hasCommands": false,
-          "dashboards": 0,
-          "scannedFiles": 1,
-          "scannedAt": "2026-12-26T20:44:50.624Z"
-        }
+        "lastVerifiedAt": "2026-12-27T00:31:38.243Z",
+        "resource": null
       },
-      "resource": {
-        "weight": "light",
-        "hotPathHooks": [],
-        "lifecycleHooks": [],
-        "modelCalls": false,
-        "hasCommands": false,
-        "dashboards": 0,
-        "scannedFiles": 1,
-        "scannedAt": "2026-12-26T20:44:50.624Z"
-      }
+      "resource": null
     },
     "shengsheng90/DSH-taskboard": {
       "pushedAt": "2026-11-02T01:50:15Z",
@@ -11693,37 +11258,15 @@
       "resource": null
     },
     "AdamPlatin123/dsh-plugin-radar": {
-      "pushedAt": "2026-12-26T01:49:04Z",
-      "scannedAt": "2026-12-26T02:51:57.623Z",
+      "pushedAt": "2026-12-26T23:12:15Z",
+      "scannedAt": "2026-12-27T00:31:22.592Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T02:51:57.623Z",
+        "scannedAt": "2026-12-27T00:31:22.592Z",
         "confidence": 55,
         "security": {
           "level": "pass",
-          "findings": [
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/cui-fetcher/fetch-cui.mjs",
-              "line": 25,
-              "detail": "硬编码外联地址 cdn.jsdelivr.net（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/cui-fetcher/fetch-cui.mjs",
-              "line": 33,
-              "detail": "硬编码外联地址 x.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/cui-fetcher/fetch-cui.mjs",
-              "line": 54,
-              "detail": "硬编码外联地址 x.com（非生态白名单域）"
-            }
-          ],
+          "findings": [],
           "scannedFiles": 1
         },
         "health": {
@@ -11732,7 +11275,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T02:51:57.623Z",
+        "lastVerifiedAt": "2026-12-27T00:31:22.592Z",
         "resource": null
       },
       "resource": null
@@ -11877,11 +11420,11 @@
       "resource": null
     },
     "wecode-ai/Wegent": {
-      "pushedAt": "2026-12-26T20:28:58Z",
-      "scannedAt": "2026-12-26T20:44:59.240Z",
+      "pushedAt": "2026-12-27T00:28:32Z",
+      "scannedAt": "2026-12-27T00:31:44.441Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:59.240Z",
+        "scannedAt": "2026-12-27T00:31:44.441Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -11951,7 +11494,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:59.240Z",
+        "lastVerifiedAt": "2026-12-27T00:31:44.441Z",
         "resource": null
       },
       "resource": null
@@ -13886,11 +13429,11 @@
       "resource": null
     },
     "agentic-os-org/ANOLISA": {
-      "pushedAt": "2026-12-26T20:17:18Z",
-      "scannedAt": "2026-12-26T20:45:06.739Z",
+      "pushedAt": "2026-12-27T00:16:36Z",
+      "scannedAt": "2026-12-27T00:31:52.529Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:45:06.739Z",
+        "scannedAt": "2026-12-27T00:31:52.529Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -13906,13 +13449,6 @@
               "rule": "dangerous-module",
               "severity": "high",
               "file": "website/scripts/generate-agent-index.test.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "website/scripts/prepare-docs.test.mjs",
               "line": 2,
               "detail": "静态引入 node:child_process（运行时代码）"
             },
@@ -14020,13 +13556,6 @@
               "file": "website/scripts/generate-agent-index.test.mjs",
               "line": 189,
               "detail": "硬编码外联地址 example.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "website/scripts/prepare-docs.mjs",
-              "line": 23,
-              "detail": "硬编码外联地址 agentic-os.sh（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
@@ -14037,7 +13566,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:45:06.739Z",
+        "lastVerifiedAt": "2026-12-27T00:31:52.529Z",
         "resource": null
       },
       "resource": null
@@ -14326,11 +13855,11 @@
       "resource": null
     },
     "daha1216/dsh-adult-tension": {
-      "pushedAt": "2026-12-26T06:09:37Z",
-      "scannedAt": "2026-12-26T09:41:40.113Z",
+      "pushedAt": "2026-12-27T00:07:44Z",
+      "scannedAt": "2026-12-27T00:31:49.292Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T09:41:40.113Z",
+        "scannedAt": "2026-12-27T00:31:49.292Z",
         "confidence": 55,
         "security": {
           "level": "pass",
@@ -14343,7 +13872,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T09:41:40.113Z",
+        "lastVerifiedAt": "2026-12-27T00:31:49.292Z",
         "resource": null
       },
       "resource": null
@@ -15426,11 +14955,11 @@
       "resource": null
     },
     "anywhere-labs/Agents-Anywhere": {
-      "pushedAt": "2026-12-26T20:22:00Z",
-      "scannedAt": "2026-12-26T20:44:23.286Z",
+      "pushedAt": "2026-12-27T00:11:00Z",
+      "scannedAt": "2026-12-27T00:31:05.835Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:23.286Z",
+        "scannedAt": "2026-12-27T00:31:05.835Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -15438,22 +14967,8 @@
             {
               "rule": "dangerous-module",
               "severity": "high",
-              "file": "connector-v3/scripts/contracts.mjs",
-              "line": 11,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
               "file": "connector-v3/scripts/pack-npm.mjs",
               "line": 17,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "desktop-v3/scripts/build-web.mjs",
-              "line": 8,
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
@@ -15480,36 +14995,8 @@
             {
               "rule": "dangerous-module",
               "severity": "medium",
-              "file": "scripts/alpha-dev.mjs",
-              "line": 9,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/alpha-sync.mjs",
-              "line": 21,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
               "file": "scripts/alpha-sync.test.mjs",
               "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/extract-module.test.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/pr-structure-advisor.mjs",
-              "line": 16,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -15520,60 +15007,74 @@
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "connector-v3/scripts/contracts.mjs",
-              "line": 48,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "desktop-v3/scripts/build-web.mjs",
-              "line": 37,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/alpha-sync.test.mjs",
+              "line": 203,
+              "detail": "硬编码外联地址 www.agents-anywhere.com（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/alpha-dev.mjs",
-              "line": 18,
+              "file": "scripts/alpha-sync.test.mjs",
+              "line": 217,
+              "detail": "硬编码外联地址 v3.agents-anywhere.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/alpha-sync.test.mjs",
+              "line": 219,
+              "detail": "硬编码外联地址 www.agents-anywhere.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/alpha-sync.test.mjs",
+              "line": 220,
+              "detail": "硬编码外联地址 www.agents-anywhere.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/alpha-sync.test.mjs",
+              "line": 222,
+              "detail": "硬编码外联地址 www.agents-anywhere.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/alpha-sync.test.mjs",
+              "line": 223,
+              "detail": "硬编码外联地址 www.agents-anywhere.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/alpha-sync.test.mjs",
+              "line": 224,
+              "detail": "硬编码外联地址 www.agents-anywhere.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/alpha-sync.test.mjs",
+              "line": 416,
               "detail": "硬编码外联地址 alpha.agents-anywhere.com（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/alpha-sync.mjs",
-              "line": 104,
+              "file": "scripts/alpha-sync.test.mjs",
+              "line": 666,
               "detail": "硬编码外联地址 alpha.agents-anywhere.com（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/alpha-sync.mjs",
-              "line": 585,
-              "detail": "硬编码外联地址 alpha.agents-anywhere.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/alpha-sync.mjs",
-              "line": 624,
-              "detail": "硬编码外联地址 alpha.agents-anywhere.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/alpha-sync.mjs",
-              "line": 632,
-              "detail": "硬编码外联地址 alpha.agents-anywhere.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/alpha-sync.mjs",
-              "line": 634,
-              "detail": "硬编码外联地址 alpha.agents-anywhere.com（非生态白名单域）"
+              "file": "connector-v3/scripts/pack-npm.mjs",
+              "line": 302,
+              "detail": "硬编码外联地址 agents-anywhere.com（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
@@ -15584,7 +15085,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:23.286Z",
+        "lastVerifiedAt": "2026-12-27T00:31:05.835Z",
         "resource": null
       },
       "resource": null
@@ -15777,11 +15278,11 @@
       "resource": null
     },
     "Ikalus1988/MisakaNet": {
-      "pushedAt": "2026-12-26T20:31:46Z",
-      "scannedAt": "2026-12-26T20:45:13.435Z",
+      "pushedAt": "2026-12-26T22:57:01Z",
+      "scannedAt": "2026-12-27T00:31:55.207Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:45:13.435Z",
+        "scannedAt": "2026-12-27T00:31:55.207Z",
         "confidence": 30,
         "security": {
           "level": "danger",
@@ -15859,62 +15360,6 @@
             {
               "rule": "external-endpoint",
               "severity": "low",
-              "file": "lib/client.js",
-              "line": 91,
-              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/client.js",
-              "line": 119,
-              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/client.js",
-              "line": 814,
-              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/client.js",
-              "line": 816,
-              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/client.js",
-              "line": 849,
-              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/client.js",
-              "line": 2242,
-              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/client.js",
-              "line": 2242,
-              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/client.js",
-              "line": 2354,
-              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
               "file": "scripts/bench_local_267.mjs",
               "line": 81,
               "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
@@ -15924,6 +15369,41 @@
               "severity": "low",
               "file": "scripts/bench_local_267.mjs",
               "line": 87,
+              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/bench_search_parity.mjs",
+              "line": 30,
+              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "workers/analytics-daily-window.test.mjs",
+              "line": 40,
+              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "workers/analytics-exposure.test.mjs",
+              "line": 131,
+              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "workers/cindy-plugin-version.test.mjs",
+              "line": 192,
+              "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "workers/cindy-plugin-version.test.mjs",
+              "line": 197,
               "detail": "硬编码外联地址 misakanet.org（非生态白名单域）"
             }
           ],
@@ -15935,7 +15415,7 @@
           "applyEntry": true,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:45:13.435Z",
+        "lastVerifiedAt": "2026-12-27T00:31:55.207Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -15944,7 +15424,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-26T20:45:13.435Z"
+          "scannedAt": "2026-12-27T00:31:55.207Z"
         }
       },
       "resource": {
@@ -15955,7 +15435,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-26T20:45:13.435Z"
+        "scannedAt": "2026-12-27T00:31:55.207Z"
       }
     },
     "kenryu42/cc-safety-net": {
@@ -18020,11 +17500,11 @@
       }
     },
     "SepineTam/mcp-for-stata": {
-      "pushedAt": "2026-12-21T13:23:40Z",
-      "scannedAt": "2026-12-21T14:50:42.828Z",
+      "pushedAt": "2026-12-27T00:13:40Z",
+      "scannedAt": "2026-12-27T00:32:02.976Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-21T14:50:42.828Z",
+        "scannedAt": "2026-12-27T00:32:02.976Z",
         "confidence": 55,
         "security": {
           "level": "pass",
@@ -18037,7 +17517,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-21T14:50:42.828Z",
+        "lastVerifiedAt": "2026-12-27T00:32:02.976Z",
         "resource": null
       },
       "resource": null
@@ -19489,11 +18969,11 @@
       "resource": null
     },
     "xiajiajun516/dsh-config-manager": {
-      "pushedAt": "2026-12-26T09:49:57Z",
-      "scannedAt": "2026-12-26T16:12:01.792Z",
+      "pushedAt": "2026-12-27T00:27:48Z",
+      "scannedAt": "2026-12-27T00:31:58.132Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:12:01.792Z",
+        "scannedAt": "2026-12-27T00:31:58.132Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -19520,34 +19000,6 @@
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/run-tests.mjs",
-              "line": 13,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/split-css-hunks.mjs",
-              "line": 42,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/star-history.mjs",
-              "line": 21,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "scripts/bench-zip.mjs",
-              "line": 148,
-              "detail": "动态 import() 固定路径 ../src/utils/zip.ts"
-            },
-            {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "scripts/oss-live-check.mjs",
@@ -19563,7 +19015,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:12:01.792Z",
+        "lastVerifiedAt": "2026-12-27T00:31:58.132Z",
         "resource": null
       },
       "resource": null
@@ -22297,11 +21749,11 @@
       }
     },
     "Hilbert-beinghappy/seektty": {
-      "pushedAt": "2026-12-26T15:48:28Z",
-      "scannedAt": "2026-12-26T16:12:39.065Z",
+      "pushedAt": "2026-12-26T23:38:11Z",
+      "scannedAt": "2026-12-27T00:32:28.767Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:12:39.065Z",
+        "scannedAt": "2026-12-27T00:32:28.767Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -22309,14 +21761,7 @@
             {
               "rule": "dangerous-module",
               "severity": "high",
-              "file": "lib/native-markdown-worker.js",
-              "line": 5,
-              "detail": "静态引入 node:worker_threads（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "lib/startup-CjI5BgXb.js",
+              "file": "lib/startup-DWf18e8s.js",
               "line": 8,
               "detail": "静态引入 node:child_process（运行时代码）"
             },
@@ -22333,34 +21778,6 @@
               "file": "scripts/clarify-doctor-acceptance.mjs",
               "line": 40,
               "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/foreground-pty-acceptance.mjs",
-              "line": 6,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/foreground-pty-acceptance.mjs",
-              "line": 54,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/mouse-pty-harness.mjs",
-              "line": 12,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "scripts/mouse-pty-harness.mjs",
-              "line": 58,
-              "detail": "动态 import() 固定路径 node-pty"
             }
           ],
           "scannedFiles": 30
@@ -22371,7 +21788,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:12:39.065Z",
+        "lastVerifiedAt": "2026-12-27T00:32:28.767Z",
         "resource": null
       },
       "resource": null
@@ -24103,11 +23520,11 @@
       "resource": null
     },
     "2BingLing/dsh-market": {
-      "pushedAt": "2026-12-25T23:40:51Z",
-      "scannedAt": "2026-12-26T02:52:28.671Z",
+      "pushedAt": "2026-12-26T22:55:32Z",
+      "scannedAt": "2026-12-27T00:32:13.907Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T02:52:28.671Z",
+        "scannedAt": "2026-12-27T00:32:13.907Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -24163,7 +23580,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T02:52:28.671Z",
+        "lastVerifiedAt": "2026-12-27T00:32:13.907Z",
         "resource": null
       },
       "resource": null
@@ -24815,11 +24232,11 @@
       }
     },
     "franksong2702/dsh-codex-connect": {
-      "pushedAt": "2026-12-26T05:27:05Z",
-      "scannedAt": "2026-12-26T09:43:33.552Z",
+      "pushedAt": "2026-12-27T00:11:29Z",
+      "scannedAt": "2026-12-27T00:32:22.310Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T09:43:33.552Z",
+        "scannedAt": "2026-12-27T00:32:22.310Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -24836,13 +24253,6 @@
               "severity": "medium",
               "file": "scripts/adaptive-task-publication-session.mjs",
               "line": 5,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/bounded-command.mjs",
-              "line": 1,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -24888,20 +24298,6 @@
               "detail": "硬编码外联地址 api.openai.com（非生态白名单域）"
             },
             {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "scripts/check-adaptive-task-matrix.mjs",
-              "line": 75,
-              "detail": "动态 import() 固定路径 tsdown"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "scripts/check-dsh-install.mjs",
-              "line": 207,
-              "detail": "动态 import() 固定路径 ./issue-211-repair.mjs"
-            },
-            {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "scripts/check-dsh-next-contract.mjs",
@@ -24924,7 +24320,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T09:43:33.552Z",
+        "lastVerifiedAt": "2026-12-27T00:32:22.310Z",
         "resource": null
       },
       "resource": null
@@ -26675,12 +26071,12 @@
       "resource": null
     },
     "wqty123/dsh-browser": {
-      "pushedAt": "2026-12-26T16:57:09Z",
-      "scannedAt": "2026-12-26T20:45:35.420Z",
+      "pushedAt": "2026-12-26T20:43:56Z",
+      "scannedAt": "2026-12-27T00:32:16.617Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:45:35.420Z",
-        "confidence": 20,
+        "scannedAt": "2026-12-27T00:32:16.617Z",
+        "confidence": 5,
         "security": {
           "level": "danger",
           "findings": [
@@ -26711,52 +26107,17 @@
               "file": "desktop-bridge/profile-loader.mjs",
               "line": 24,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "dsh-host-patch/main-extensions.mjs",
-              "line": 107,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "verify-reference.cjs",
-              "line": 113,
-              "detail": "硬编码外联地址 cn.bing.com（非生态白名单域）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "desktop-bridge/main.mjs",
-              "line": 12,
-              "detail": "动态 import() 固定路径 ./native-host-runtime.mjs"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "desktop-bridge/plugin-browser-bridge.js",
-              "line": 1200,
-              "detail": "硬编码外联地址 example.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "desktop-bridge/plugin-browser-bridge.js",
-              "line": 1300,
-              "detail": "硬编码外联地址 example.com（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
         },
         "health": {
-          "manifestValid": true,
+          "manifestValid": false,
           "dshBundleDeclared": false,
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:45:35.420Z",
+        "lastVerifiedAt": "2026-12-27T00:32:16.617Z",
         "resource": null
       },
       "resource": null
@@ -27648,11 +27009,11 @@
       "resource": null
     },
     "runzhliu/deepseek-harness-docker": {
-      "pushedAt": "2026-12-26T10:38:35Z",
-      "scannedAt": "2026-12-26T16:12:27.572Z",
+      "pushedAt": "2026-12-27T00:21:46Z",
+      "scannedAt": "2026-12-27T00:32:19.010Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:12:27.572Z",
+        "scannedAt": "2026-12-27T00:32:19.010Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -27676,13 +27037,6 @@
               "severity": "medium",
               "file": "scripts/capture-superagent.cjs",
               "line": 1,
-              "detail": "工具链脚本引入 node:child_process"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/dsh-web-relay.test.cjs",
-              "line": 4,
               "detail": "工具链脚本引入 node:child_process"
             },
             {
@@ -27789,13 +27143,6 @@
               "file": "plugins/dsh-browser-desktop/client.test.js",
               "line": 148,
               "detail": "硬编码外联地址 app.example（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "plugins/dsh-browser-desktop/index.js",
-              "line": 24,
-              "detail": "硬编码外联地址 browser-desktop.invalid（非生态白名单域）"
             }
           ],
           "scannedFiles": 16
@@ -27806,7 +27153,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:12:27.572Z",
+        "lastVerifiedAt": "2026-12-27T00:32:19.010Z",
         "resource": null
       },
       "resource": null
@@ -30665,12 +30012,12 @@
       }
     },
     "kingcharleslzy-ai/dsh-purge": {
-      "pushedAt": "2026-12-26T15:19:48Z",
-      "scannedAt": "2026-12-26T16:10:59.759Z",
+      "pushedAt": "2026-12-27T00:25:44Z",
+      "scannedAt": "2026-12-27T00:30:49.161Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:10:59.759Z",
-        "confidence": 30,
+        "scannedAt": "2026-12-27T00:30:49.160Z",
+        "confidence": 20,
         "security": {
           "level": "danger",
           "findings": [
@@ -30691,86 +30038,9 @@
             {
               "rule": "dangerous-module",
               "severity": "high",
-              "file": "lib/desktop.js",
-              "line": 9,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
               "file": "lib/extract-asar.js",
               "line": 4,
               "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "bin/community.js",
-              "line": 4,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/community.js",
-              "line": 99,
-              "detail": "动态 import() 固定路径 ../lib/core.js"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/community.js",
-              "line": 110,
-              "detail": "动态 import() 固定路径 ../lib/core.js"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/community.js",
-              "line": 121,
-              "detail": "动态 import() 固定路径 ../lib/core.js"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/community.js",
-              "line": 235,
-              "detail": "动态 import() 固定路径 ../lib/selfcheck.js"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/community.js",
-              "line": 297,
-              "detail": "动态 import() 固定路径 ../lib/selfcheck.js"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/community.js",
-              "line": 302,
-              "detail": "动态 import() 固定路径 ../lib/manual-apply-profile.js"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/community.js",
-              "line": 346,
-              "detail": "动态 import() 固定路径 ../lib/host-layout.js"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/dsh-purge.js",
-              "line": 70,
-              "detail": "动态 import() 固定路径 ../lib/profile-scope.mjs"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/dsh-purge.js",
-              "line": 167,
-              "detail": "动态 import() 固定路径 ../lib/uninstall.js"
             },
             {
               "rule": "dynamic-import-literal",
@@ -30792,10 +30062,10 @@
         "health": {
           "manifestValid": true,
           "dshBundleDeclared": false,
-          "applyEntry": true,
+          "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:10:59.759Z",
+        "lastVerifiedAt": "2026-12-27T00:30:49.160Z",
         "resource": {
           "weight": "heavy",
           "hotPathHooks": [
@@ -30810,7 +30080,7 @@
           "hasCommands": true,
           "dashboards": 2,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-26T16:10:59.759Z"
+          "scannedAt": "2026-12-27T00:30:49.160Z"
         }
       },
       "resource": {
@@ -30827,7 +30097,7 @@
         "hasCommands": true,
         "dashboards": 2,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-26T16:10:59.759Z"
+        "scannedAt": "2026-12-27T00:30:49.160Z"
       }
     },
     "JayCRL/MobileVC": {
@@ -33268,11 +32538,11 @@
       }
     },
     "iJetLi/dsh-providers-hub": {
-      "pushedAt": "2026-12-26T20:38:13Z",
-      "scannedAt": "2026-12-26T20:45:30.637Z",
+      "pushedAt": "2026-12-26T23:28:26Z",
+      "scannedAt": "2026-12-27T00:32:06.751Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:45:30.637Z",
+        "scannedAt": "2026-12-27T00:32:06.751Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -33294,13 +32564,6 @@
             {
               "rule": "dangerous-module",
               "severity": "medium",
-              "file": "scripts/build-standalone.mjs",
-              "line": 47,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
               "file": "scripts/check-dsh-versions.mjs",
               "line": 25,
               "detail": "静态引入 node:child_process（工具链脚本）"
@@ -33315,30 +32578,9 @@
             {
               "rule": "dangerous-module",
               "severity": "medium",
-              "file": "scripts/local-agent.mjs",
-              "line": 38,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
               "file": "tools/measure-model-label.mjs",
               "line": 40,
               "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/fetch-doubao-bdms-sdk.mjs",
-              "line": 25,
-              "detail": "硬编码外联地址 www.doubao.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/fetch-doubao-bdms-sdk.mjs",
-              "line": 26,
-              "detail": "硬编码外联地址 lf-flow-web-cdn.doubao.com（非生态白名单域）"
             },
             {
               "rule": "dynamic-import-literal",
@@ -33363,7 +32605,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:45:30.637Z",
+        "lastVerifiedAt": "2026-12-27T00:32:06.751Z",
         "resource": null
       },
       "resource": null
@@ -36306,11 +35548,11 @@
       }
     },
     "tw93/Mole": {
-      "pushedAt": "2026-12-26T16:03:53Z",
-      "scannedAt": "2026-12-26T16:10:54.290Z",
+      "pushedAt": "2026-12-27T00:15:32Z",
+      "scannedAt": "2026-12-27T00:30:46.436Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:10:54.290Z",
+        "scannedAt": "2026-12-27T00:30:46.436Z",
         "confidence": 55,
         "security": {
           "level": "pass",
@@ -36323,7 +35565,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:10:54.290Z",
+        "lastVerifiedAt": "2026-12-27T00:30:46.436Z",
         "resource": null
       },
       "resource": null
@@ -37956,12 +37198,12 @@
       "resource": null
     },
     "topmindspace/dsh-super-kanban": {
-      "pushedAt": "2026-12-26T15:28:29Z",
-      "scannedAt": "2026-12-26T16:12:35.570Z",
+      "pushedAt": "2026-12-27T00:06:47Z",
+      "scannedAt": "2026-12-27T00:32:25.552Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:12:35.570Z",
-        "confidence": 80,
+        "scannedAt": "2026-12-27T00:32:25.552Z",
+        "confidence": 70,
         "security": {
           "level": "pass",
           "findings": [],
@@ -37970,10 +37212,10 @@
         "health": {
           "manifestValid": true,
           "dshBundleDeclared": false,
-          "applyEntry": true,
+          "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:12:35.570Z",
+        "lastVerifiedAt": "2026-12-27T00:32:25.552Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -37982,7 +37224,7 @@
           "hasCommands": false,
           "dashboards": 1,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-26T16:12:35.570Z"
+          "scannedAt": "2026-12-27T00:32:25.552Z"
         }
       },
       "resource": {
@@ -37993,7 +37235,7 @@
         "hasCommands": false,
         "dashboards": 1,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-26T16:12:35.570Z"
+        "scannedAt": "2026-12-27T00:32:25.552Z"
       }
     },
     "oneclickvirt/ecs": {
@@ -38405,29 +37647,15 @@
       }
     },
     "oneclickvirt/oneclickvirt": {
-      "pushedAt": "2026-12-26T15:15:23Z",
-      "scannedAt": "2026-12-26T16:12:09.016Z",
+      "pushedAt": "2026-12-26T23:41:26Z",
+      "scannedAt": "2026-12-27T00:32:02.191Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:12:09.016Z",
-        "confidence": 20,
+        "scannedAt": "2026-12-27T00:32:02.191Z",
+        "confidence": 45,
         "security": {
-          "level": "danger",
+          "level": "warn",
           "findings": [
-            {
-              "rule": "eval-call",
-              "severity": "high",
-              "file": "skills/dsh-client.test.mjs",
-              "line": 28,
-              "detail": "调用 eval() 动态执行代码"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/check_dsh_host.mjs",
-              "line": 13,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
             {
               "rule": "dangerous-module",
               "severity": "medium",
@@ -38452,83 +37680,6 @@
             {
               "rule": "external-endpoint",
               "severity": "low",
-              "file": "skills/dsh-client.test.mjs",
-              "line": 14,
-              "detail": "硬编码外联地址 dsh.local（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "skills/dsh-client.test.mjs",
-              "line": 23,
-              "detail": "硬编码外联地址 dsh.local（非生态白名单域）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "skills/dsh-client.test.mjs",
-              "line": 31,
-              "detail": "动态 import() 固定路径 react-dom/client"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "skills/dsh-service.test.mjs",
-              "line": 127,
-              "detail": "硬编码外联地址 example.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "skills/dsh-service.test.mjs",
-              "line": 127,
-              "detail": "硬编码外联地址 example.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "skills/dsh-service.test.mjs",
-              "line": 128,
-              "detail": "硬编码外联地址 example.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "skills/dsh-service.test.mjs",
-              "line": 128,
-              "detail": "硬编码外联地址 example.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "skills/dsh-service.test.mjs",
-              "line": 128,
-              "detail": "硬编码外联地址 example.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "skills/dsh-service.test.mjs",
-              "line": 129,
-              "detail": "硬编码外联地址 192.0.2.1（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "skills/dsh-service.test.mjs",
-              "line": 129,
-              "detail": "硬编码外联地址 192.0.2.1（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "skills/dsh-service.test.mjs",
-              "line": 131,
-              "detail": "硬编码外联地址 example.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
               "file": "web/vite.config.js",
               "line": 23,
               "detail": "硬编码外联地址 0.0.0.0（非生态白名单域）"
@@ -38542,7 +37693,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T16:12:09.016Z",
+        "lastVerifiedAt": "2026-12-27T00:32:02.191Z",
         "resource": null
       },
       "resource": null
@@ -38824,50 +37975,15 @@
       "resource": null
     },
     "vshulcz/deja-vu": {
-      "pushedAt": "2026-12-26T14:23:32Z",
-      "scannedAt": "2026-12-26T16:11:24.117Z",
+      "pushedAt": "2026-12-26T22:48:45Z",
+      "scannedAt": "2026-12-27T00:31:21.513Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T16:11:24.117Z",
+        "scannedAt": "2026-12-27T00:31:21.513Z",
         "confidence": 30,
         "security": {
           "level": "danger",
           "findings": [
-            {
-              "rule": "eval-call",
-              "severity": "high",
-              "file": "scripts/release_npm_test.mjs",
-              "line": 18,
-              "detail": "调用 eval() 动态执行代码"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "extensions/dsh/index.js",
-              "line": 9,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "extensions/dsh/search.js",
-              "line": 1,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "extensions/magpie/deja.hooks.mjs",
-              "line": 12,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "extensions/openclaw/index.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
             {
               "rule": "dangerous-module",
               "severity": "high",
@@ -38885,29 +38001,8 @@
             {
               "rule": "dangerous-module",
               "severity": "high",
-              "file": "extensions/vscode/extension.js",
-              "line": 3,
-              "detail": "运行时代码引入 child_process"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "extensions/grok/bin/deja-mcp.mjs",
-              "line": 10,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
               "file": "extensions/grok/hooks/recall.mjs",
               "line": 15,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "extensions/kimi/bin/deja-mcp.mjs",
-              "line": 11,
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
@@ -38918,39 +38013,11 @@
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/extension-drift.mjs",
-              "line": 22,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/release-npm.mjs",
-              "line": 13,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/release_clawhub_auth_test.mjs",
-              "line": 51,
-              "detail": "硬编码外联地址 clawhub.ai（非生态白名单域）"
-            },
-            {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "scripts/release-clawhub-auth.mjs",
               "line": 4,
               "detail": "硬编码外联地址 clawhub.ai（非生态白名单域）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "extensions/dsh/index.js",
-              "line": 23,
-              "detail": "动态 import() 固定路径 @deepseek-ai/dsh-tools"
             },
             {
               "rule": "dynamic-import-literal",
@@ -38968,40 +38035,10 @@
           "applyEntry": false,
           "buildStatus": "passing"
         },
-        "lastVerifiedAt": "2026-12-26T16:11:24.117Z",
-        "resource": {
-          "weight": "heavy",
-          "hotPathHooks": [
-            "agent/pre-step",
-            "tools/post-execute"
-          ],
-          "lifecycleHooks": [
-            "session/created",
-            "session/disposed"
-          ],
-          "modelCalls": false,
-          "hasCommands": false,
-          "dashboards": 0,
-          "scannedFiles": 1,
-          "scannedAt": "2026-12-26T16:11:24.117Z"
-        }
+        "lastVerifiedAt": "2026-12-27T00:31:21.513Z",
+        "resource": null
       },
-      "resource": {
-        "weight": "heavy",
-        "hotPathHooks": [
-          "agent/pre-step",
-          "tools/post-execute"
-        ],
-        "lifecycleHooks": [
-          "session/created",
-          "session/disposed"
-        ],
-        "modelCalls": false,
-        "hasCommands": false,
-        "dashboards": 0,
-        "scannedFiles": 1,
-        "scannedAt": "2026-12-26T16:11:24.117Z"
-      }
+      "resource": null
     },
     "WNLUO/dsh-mobile-plugin": {
       "pushedAt": "2026-12-26T18:12:17Z",
@@ -39729,11 +38766,11 @@
       }
     },
     "ai-timon/timon": {
-      "pushedAt": "2026-12-26T20:32:03Z",
-      "scannedAt": "2026-12-26T20:44:53.627Z",
+      "pushedAt": "2026-12-26T21:30:06Z",
+      "scannedAt": "2026-12-27T00:31:41.453Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:53.627Z",
+        "scannedAt": "2026-12-27T00:31:41.453Z",
         "confidence": 5,
         "security": {
           "level": "danger",
@@ -39750,13 +38787,6 @@
               "severity": "medium",
               "file": "scripts/changelog-fragments.mjs",
               "line": 27,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/changelog-fragments.test.mjs",
-              "line": 3,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -39790,36 +38820,8 @@
             {
               "rule": "dangerous-module",
               "severity": "medium",
-              "file": "scripts/ci-changes.test.mjs",
-              "line": 10,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
               "file": "scripts/google-client-secret.test.mjs",
               "line": 10,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/i18n-report.test.mjs",
-              "line": 9,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/install-ps1.test.mjs",
-              "line": 10,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/install-sh.test.mjs",
-              "line": 9,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
@@ -39832,34 +38834,6 @@
             {
               "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/ci-changes.test.mjs",
-              "line": 468,
-              "detail": "硬编码外联地址 api.github.invalid（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/ci-changes.test.mjs",
-              "line": 512,
-              "detail": "硬编码外联地址 api.example（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/gen-emoji-data.mjs",
-              "line": 19,
-              "detail": "硬编码外联地址 www.unicode.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/gen-reasoning-catalog.mjs",
-              "line": 24,
-              "detail": "硬编码外联地址 models.dev（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
               "file": "scripts/gen-reasoning-catalog.test.mjs",
               "line": 7,
               "detail": "硬编码外联地址 api.zeta.example（非生态白名单域）"
@@ -39867,16 +38841,79 @@
             {
               "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/install-ps1.test.mjs",
-              "line": 61,
-              "detail": "硬编码外联地址 docs.timon-ai.com（非生态白名单域）"
+              "file": "scripts/mcp-apps-catalog.mjs",
+              "line": 35,
+              "detail": "硬编码外联地址 registry.modelcontextprotocol.io（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/install-sh.test.mjs",
-              "line": 42,
-              "detail": "硬编码外联地址 docs.timon-ai.com（非生态白名单域）"
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 20,
+              "detail": "硬编码外联地址 mcp.linear.app（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 21,
+              "detail": "硬编码外联地址 mcp.figma.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 23,
+              "detail": "硬编码外联地址 stripecheckup.vercel.app（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 24,
+              "detail": "硬编码外联地址 foo.trycloudflare.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 26,
+              "detail": "硬编码外联地址 gateway.other.example（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 27,
+              "detail": "硬编码外联地址 mcp.example.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 28,
+              "detail": "硬编码外联地址 mcp.neon.tech（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 32,
+              "detail": "硬编码外联地址 mcp.example.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 33,
+              "detail": "硬编码外联地址 huggingface.co（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/mcp-apps-catalog.test.mjs",
+              "line": 34,
+              "detail": "硬编码外联地址 nordic.example（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
@@ -39887,7 +38924,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:53.627Z",
+        "lastVerifiedAt": "2026-12-27T00:31:41.453Z",
         "resource": null
       },
       "resource": null
@@ -40065,12 +39102,12 @@
       }
     },
     "mochi-fish/dsh-fish": {
-      "pushedAt": "2026-12-26T18:14:06Z",
-      "scannedAt": "2026-12-26T20:45:32.937Z",
+      "pushedAt": "2026-12-26T21:56:57Z",
+      "scannedAt": "2026-12-27T00:32:09.969Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:45:32.937Z",
-        "confidence": 55,
+        "scannedAt": "2026-12-27T00:32:09.969Z",
+        "confidence": 45,
         "security": {
           "level": "warn",
           "findings": [
@@ -40087,27 +39124,6 @@
               "file": ".github/pack-check.mjs",
               "line": 8,
               "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/bili.js",
-              "line": 32,
-              "detail": "硬编码外联地址 api.bilibili.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/bili.js",
-              "line": 532,
-              "detail": "硬编码外联地址 www.bilibili.com（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "lib/bili.js",
-              "line": 858,
-              "detail": "硬编码外联地址 www.bilibili.com（非生态白名单域）"
             },
             {
               "rule": "external-endpoint",
@@ -40136,10 +39152,10 @@
         "health": {
           "manifestValid": true,
           "dshBundleDeclared": false,
-          "applyEntry": true,
+          "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:45:32.937Z",
+        "lastVerifiedAt": "2026-12-27T00:32:09.969Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -40148,7 +39164,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-26T20:45:32.937Z"
+          "scannedAt": "2026-12-27T00:32:09.969Z"
         }
       },
       "resource": {
@@ -40159,7 +39175,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-26T20:45:32.937Z"
+        "scannedAt": "2026-12-27T00:32:09.969Z"
       }
     },
     "icyaaaww/dsh-soul": {
@@ -41029,22 +40045,15 @@
       "resource": null
     },
     "Fei-Craft/DS-Bot": {
-      "pushedAt": "2026-12-26T20:43:15Z",
-      "scannedAt": "2026-12-26T20:44:10.458Z",
+      "pushedAt": "2026-12-27T00:28:53Z",
+      "scannedAt": "2026-12-27T00:30:52.043Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:10.457Z",
+        "scannedAt": "2026-12-27T00:30:52.043Z",
         "confidence": 5,
         "security": {
           "level": "danger",
           "findings": [
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "app/vite.config.js",
-              "line": 3,
-              "detail": "静态引入 node:vm（运行时代码）"
-            },
             {
               "rule": "dangerous-module",
               "severity": "high",
@@ -41068,57 +40077,8 @@
             },
             {
               "rule": "dangerous-module",
-              "severity": "high",
-              "file": "app/scripts/bench-log-tail.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "app/scripts/check-lifecycle.mjs",
-              "line": 5,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "app/scripts/check-packed.mjs",
-              "line": 7,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "app/scripts/check-update.mjs",
-              "line": 6,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "app/scripts/dist.mjs",
-              "line": 6,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/check-pure-base-sync.mjs",
-              "line": 10,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
               "severity": "medium",
               "file": "scripts/check-release-milestone.mjs",
-              "line": 13,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/release-auto-fixes.mjs",
               "line": 13,
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
@@ -41130,34 +40090,6 @@
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/start.mjs",
-              "line": 8,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/start.mjs",
-              "line": 381,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "app/engine/index.js",
-              "line": 327,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "app/scripts/bench-log-tail.mjs",
-              "line": 11,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "app/scripts/bench-markdown.mjs",
@@ -41167,16 +40099,100 @@
             {
               "rule": "dynamic-import-literal",
               "severity": "low",
-              "file": "ds-bot/code-mode.js",
-              "line": 20,
-              "detail": "动态 import() 固定路径 ./src/host/code-mode.js"
+              "file": "ds-bot/plugin.js",
+              "line": 11,
+              "detail": "动态 import() 固定路径 ./index.js"
             },
             {
               "rule": "dynamic-import-literal",
               "severity": "low",
               "file": "ds-bot/plugin.js",
-              "line": 11,
-              "detail": "动态 import() 固定路径 ./index.js"
+              "line": 17,
+              "detail": "动态 import() 固定路径 ./code-mode.js"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "ds-bot/plugin.js",
+              "line": 18,
+              "detail": "动态 import() 固定路径 ./src/host/bot-code-mode.js"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "ds-bot/plugin.js",
+              "line": 24,
+              "detail": "动态 import() 固定路径 ./code-mode.js"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "ds-bot/plugin.js",
+              "line": 25,
+              "detail": "动态 import() 固定路径 ./src/host/bot-code-mode.js"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "ds-bot/web-search.js",
+              "line": 49,
+              "detail": "硬编码外联地址 api.deepseek.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "ds-bot/web-search.js",
+              "line": 50,
+              "detail": "硬编码外联地址 api.deepseek.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "ds-bot/web-search.js",
+              "line": 51,
+              "detail": "硬编码外联地址 api.ant-ling.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "ds-bot/web-search.js",
+              "line": 52,
+              "detail": "硬编码外联地址 api.anthropic.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "ds-bot/web-search.js",
+              "line": 53,
+              "detail": "硬编码外联地址 inference.baseten.co（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "ds-bot/web-search.js",
+              "line": 54,
+              "detail": "硬编码外联地址 api.cerebras.ai（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "ds-bot/web-search.js",
+              "line": 55,
+              "detail": "硬编码外联地址 api.deepseek.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "ds-bot/web-search.js",
+              "line": 56,
+              "detail": "硬编码外联地址 api.fireworks.ai（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "ds-bot/web-search.js",
+              "line": 57,
+              "detail": "硬编码外联地址 generativelanguage.googleapis.com（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
@@ -41187,7 +40203,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:10.457Z",
+        "lastVerifiedAt": "2026-12-27T00:30:52.043Z",
         "resource": null
       },
       "resource": null
@@ -42558,36 +41574,15 @@
       "resource": null
     },
     "Ebony-Vinyl/dsh-our-free-model": {
-      "pushedAt": "2026-12-26T19:25:51Z",
-      "scannedAt": "2026-12-26T20:43:56.722Z",
+      "pushedAt": "2026-12-26T22:39:54Z",
+      "scannedAt": "2026-12-27T00:30:45.346Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:43:56.722Z",
-        "confidence": 30,
+        "scannedAt": "2026-12-27T00:30:45.346Z",
+        "confidence": 20,
         "security": {
           "level": "danger",
           "findings": [
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "client/source-test.mjs",
-              "line": 3,
-              "detail": "静态引入 node:vm（运行时代码）"
-            },
-            {
-              "rule": "new-function",
-              "severity": "high",
-              "file": "client/source-test.mjs",
-              "line": 61,
-              "detail": "new Function() 动态构造并执行代码"
-            },
-            {
-              "rule": "new-function",
-              "severity": "high",
-              "file": "client/source-test.mjs",
-              "line": 209,
-              "detail": "new Function() 动态构造并执行代码"
-            },
             {
               "rule": "dangerous-module",
               "severity": "high",
@@ -42603,20 +41598,6 @@
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
-              "rule": "new-function",
-              "severity": "high",
-              "file": "scripts/_render-probe.mjs",
-              "line": 127,
-              "detail": "new Function() 动态构造并执行代码"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "index.js",
-              "line": 126,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "client/verify-determinism.mjs",
@@ -42624,59 +41605,10 @@
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/architecture-governance-test.mjs",
-              "line": 6,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "scripts/build-channel-pack.mjs",
               "line": 61,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/build-legacy-payload.mjs",
-              "line": 16,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/build-magpie-engine.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/build-manifest.mjs",
-              "line": 40,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/build-standalone-ui.mjs",
-              "line": 20,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/bun-fetch-test.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/bun-fetch-test.mjs",
-              "line": 422,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
@@ -42687,25 +41619,109 @@
               "detail": "动态 import() 固定路径 @deepseek-ai/dsh-llm"
             },
             {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "client/source-test.mjs",
-              "line": 442,
-              "detail": "动态 import() 固定路径 ../scripts/build-sponsor.mjs"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "scripts/aggregate-security-test.mjs",
-              "line": 216,
-              "detail": "硬编码外联地址 fixture.invalid（非生态白名单域）"
-            },
-            {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "scripts/aggregate-test.mjs",
               "line": 143,
               "detail": "硬编码外联地址 res.openai.azure.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/aggregate-test.mjs",
+              "line": 148,
+              "detail": "硬编码外联地址 res.openai.azure.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/aggregate-test.mjs",
+              "line": 150,
+              "detail": "硬编码外联地址 api.cloudflare.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/aggregate-test.mjs",
+              "line": 154,
+              "detail": "硬编码外联地址 api.cloudflare.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/aggregate-test.mjs",
+              "line": 177,
+              "detail": "硬编码外联地址 api.cerebras.ai（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/aggregate-test.mjs",
+              "line": 177,
+              "detail": "硬编码外联地址 api.cerebras.ai（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/aggregate-test.mjs",
+              "line": 177,
+              "detail": "硬编码外联地址 api.cerebras.ai（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/aggregate-test.mjs",
+              "line": 193,
+              "detail": "硬编码外联地址 api.anthropic.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/aggregate-test.mjs",
+              "line": 567,
+              "detail": "硬编码外联地址 api.minimaxi.com（非生态白名单域）"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "scripts/aggregate-wiring-test.mjs",
+              "line": 170,
+              "detail": "动态 import() 固定路径 ../src/upstream.js"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "scripts/aggregate-wiring-test.mjs",
+              "line": 171,
+              "detail": "动态 import() 固定路径 ../index.js"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/aggregate-wiring-test.mjs",
+              "line": 538,
+              "detail": "硬编码外联地址 test（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/anthropic-test.mjs",
+              "line": 77,
+              "detail": "硬编码外联地址 example.test（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "scripts/anthropic-test.mjs",
+              "line": 96,
+              "detail": "硬编码外联地址 example.test（非生态白名单域）"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "scripts/auto-checkin-tick-test.mjs",
+              "line": 21,
+              "detail": "动态 import() 固定路径 typescript"
             }
           ],
           "scannedFiles": 30
@@ -42713,31 +41729,13 @@
         "health": {
           "manifestValid": true,
           "dshBundleDeclared": false,
-          "applyEntry": true,
+          "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:43:56.722Z",
-        "resource": {
-          "weight": "medium",
-          "hotPathHooks": [],
-          "lifecycleHooks": [],
-          "modelCalls": true,
-          "hasCommands": false,
-          "dashboards": 0,
-          "scannedFiles": 1,
-          "scannedAt": "2026-12-26T20:43:56.721Z"
-        }
+        "lastVerifiedAt": "2026-12-27T00:30:45.346Z",
+        "resource": null
       },
-      "resource": {
-        "weight": "medium",
-        "hotPathHooks": [],
-        "lifecycleHooks": [],
-        "modelCalls": true,
-        "hasCommands": false,
-        "dashboards": 0,
-        "scannedFiles": 1,
-        "scannedAt": "2026-12-26T20:43:56.721Z"
-      }
+      "resource": null
     },
     "Ebony-Vinyl/EAC-Desktop": {
       "pushedAt": "2026-11-28T12:47:51Z",
@@ -44643,11 +43641,11 @@
       "resource": null
     },
     "aureth-labs/dsh-aurabot": {
-      "pushedAt": "2026-12-26T20:01:47Z",
-      "scannedAt": "2026-12-26T20:45:01.942Z",
+      "pushedAt": "2026-12-26T21:16:05Z",
+      "scannedAt": "2026-12-27T00:31:48.212Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:45:01.942Z",
+        "scannedAt": "2026-12-27T00:31:48.211Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -44711,51 +43709,9 @@
             {
               "rule": "dangerous-module",
               "severity": "medium",
-              "file": "scripts/sync-harness.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
               "file": "scripts/upgrade.mjs",
               "line": 1,
               "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/verify-install.mjs",
-              "line": 28,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/verify-install.mjs",
-              "line": 77,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/verify-install.mjs",
-              "line": 84,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/verify-install.mjs",
-              "line": 110,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/verify-install.mjs",
-              "line": 133,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dangerous-module",
@@ -44791,6 +43747,27 @@
               "file": "scripts/dsh.mjs",
               "line": 82,
               "detail": "动态 import() 固定路径 ./bundle-client.mjs"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "scripts/dsh.mjs",
+              "line": 216,
+              "detail": "动态 import() 固定路径 ../src/core/runtime/instance.ts"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "scripts/dsh.mjs",
+              "line": 218,
+              "detail": "动态 import() 固定路径 ../src/core/module/dev-repositories.ts"
+            },
+            {
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "scripts/source-runtime.mjs",
+              "line": 99,
+              "detail": "动态 import() 固定路径 ../packages/app/index.ts"
             }
           ],
           "scannedFiles": 30
@@ -44801,7 +43778,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:45:01.942Z",
+        "lastVerifiedAt": "2026-12-27T00:31:48.211Z",
         "resource": {
           "weight": "light",
           "hotPathHooks": [],
@@ -44810,7 +43787,7 @@
           "hasCommands": false,
           "dashboards": 0,
           "scannedFiles": 1,
-          "scannedAt": "2026-12-26T20:45:01.942Z"
+          "scannedAt": "2026-12-27T00:31:48.211Z"
         }
       },
       "resource": {
@@ -44821,7 +43798,7 @@
         "hasCommands": false,
         "dashboards": 0,
         "scannedFiles": 1,
-        "scannedAt": "2026-12-26T20:45:01.942Z"
+        "scannedAt": "2026-12-27T00:31:48.211Z"
       }
     },
     "sleepy-zone/sleepy-character-lab": {
@@ -44923,11 +43900,11 @@
       }
     },
     "hermes-labs-ai/lintlang": {
-      "pushedAt": "2026-12-26T20:08:08Z",
-      "scannedAt": "2026-12-26T20:45:44.733Z",
+      "pushedAt": "2026-12-26T23:47:26Z",
+      "scannedAt": "2026-12-27T00:32:30.843Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:45:44.733Z",
+        "scannedAt": "2026-12-27T00:32:30.843Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -44955,17 +43932,17 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:45:44.733Z",
+        "lastVerifiedAt": "2026-12-27T00:32:30.843Z",
         "resource": null
       },
       "resource": null
     },
     "BotHarness/DeepSeekBot": {
-      "pushedAt": "2026-12-26T19:47:30Z",
-      "scannedAt": "2026-12-26T20:44:50.897Z",
+      "pushedAt": "2026-12-27T00:12:01Z",
+      "scannedAt": "2026-12-27T00:31:37.711Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:50.897Z",
+        "scannedAt": "2026-12-27T00:31:37.711Z",
         "confidence": 45,
         "security": {
           "level": "warn",
@@ -44994,23 +43971,9 @@
             {
               "rule": "dangerous-module",
               "severity": "medium",
-              "file": "scripts/android-qa-apk-cache.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
               "file": "scripts/android-qa.mjs",
               "line": 3,
               "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/bench-human-activity.mjs",
-              "line": 66,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
             },
             {
               "rule": "dangerous-module",
@@ -45018,34 +43981,6 @@
               "file": "scripts/browser-lifecycle-report.mjs",
               "line": 3,
               "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/call-keyframe-eval.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/call-keyframe-eval.mjs",
-              "line": 46,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/call-keyframe-eval.mjs",
-              "line": 50,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/capture-scheduling-diagnostics.mjs",
-              "line": 4,
-              "detail": "静态引入 node:worker_threads（工具链脚本）"
             },
             {
               "rule": "dangerous-module",
@@ -45067,13 +44002,6 @@
               "file": "scripts/check-host-readers.mjs",
               "line": 3,
               "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/check-inbox-transitions.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（工具链脚本）"
             }
           ],
           "scannedFiles": 30
@@ -45084,7 +44012,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:50.897Z",
+        "lastVerifiedAt": "2026-12-27T00:31:37.711Z",
         "resource": null
       },
       "resource": null
@@ -45151,11 +44079,11 @@
       "resource": null
     },
     "nexu-io/opentv": {
-      "pushedAt": "2026-12-26T20:39:53Z",
-      "scannedAt": "2026-12-26T20:44:33.911Z",
+      "pushedAt": "2026-12-27T00:20:18Z",
+      "scannedAt": "2026-12-27T00:31:16.901Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:33.911Z",
+        "scannedAt": "2026-12-27T00:31:16.901Z",
         "confidence": 20,
         "security": {
           "level": "danger",
@@ -45163,22 +44091,8 @@
             {
               "rule": "dangerous-module",
               "severity": "high",
-              "file": "desktop/e2e/canvas.spec.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
               "file": "desktop/e2e/close.mjs",
               "line": 1,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "desktop/e2e/feed.mjs",
-              "line": 2,
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
@@ -45198,65 +44112,9 @@
             {
               "rule": "dangerous-module",
               "severity": "high",
-              "file": "desktop/e2e/launch.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "desktop/e2e/lifecycle.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "desktop/e2e/lifecycle.test.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
               "file": "desktop/e2e/media-preview.spec.mjs",
               "line": 1,
               "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "desktop/e2e/packaged.spec.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "desktop/e2e/public.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "desktop/e2e/sculta.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/build-architecture-diagram.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/build-brand-assets.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
               "rule": "dangerous-module",
@@ -45264,20 +44122,6 @@
               "file": "scripts/precommit.mjs",
               "line": 4,
               "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/test-offline.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "desktop/e2e/feed.mjs",
-              "line": 77,
-              "detail": "动态 import() 固定路径 app-builder-lib/out/targets/blockmap/blockmap.js"
             },
             {
               "rule": "external-endpoint",
@@ -45299,6 +44143,13 @@
               "file": "desktop/e2e/install.mjs",
               "line": 129,
               "detail": "动态 import() 固定路径 ./sculta.mjs"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "desktop/e2e/media-preview.spec.mjs",
+              "line": 74,
+              "detail": "硬编码外联地址 example.invalid（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
@@ -45309,7 +44160,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:33.911Z",
+        "lastVerifiedAt": "2026-12-27T00:31:16.901Z",
         "resource": null
       },
       "resource": null
@@ -45727,29 +44578,15 @@
       }
     },
     "ZSeven-W/op-studio": {
-      "pushedAt": "2026-12-26T16:15:30Z",
-      "scannedAt": "2026-12-26T20:44:16.285Z",
+      "pushedAt": "2026-12-27T00:16:43Z",
+      "scannedAt": "2026-12-27T00:30:57.964Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:16.285Z",
+        "scannedAt": "2026-12-27T00:30:57.964Z",
         "confidence": 5,
         "security": {
           "level": "danger",
           "findings": [
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "packages/op-embedded-canvas/build.mjs",
-              "line": 12,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "packages/scripts/sync-version.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
             {
               "rule": "dangerous-module",
               "severity": "high",
@@ -45758,39 +44595,11 @@
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "packages/op-codex/scripts/build-editor-runtime.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "packages/op-codex/scripts/canvas-smoke.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "packages/op-chrome-extension/wasm-core.js",
-              "line": 46,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
               "rule": "external-endpoint",
               "severity": "low",
               "file": "crates/op-html/assets/snapshot-extractor.js",
               "line": 719,
               "detail": "硬编码外联地址 www.w3.org（非生态白名单域）"
-            },
-            {
-              "rule": "external-endpoint",
-              "severity": "low",
-              "file": "packages/op-chrome-extension/scripts/check-design-evidence.mjs",
-              "line": 34,
-              "detail": "硬编码外联地址 secret.example（非生态白名单域）"
             },
             {
               "rule": "dynamic-import-literal",
@@ -45829,18 +44638,18 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:16.285Z",
+        "lastVerifiedAt": "2026-12-27T00:30:57.964Z",
         "resource": null
       },
       "resource": null
     },
     "loopx-project/loopx": {
-      "pushedAt": "2026-12-26T20:29:57Z",
-      "scannedAt": "2026-12-26T20:44:20.191Z",
+      "pushedAt": "2026-12-27T00:03:04Z",
+      "scannedAt": "2026-12-27T00:31:01.192Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:20.191Z",
-        "confidence": 20,
+        "scannedAt": "2026-12-27T00:31:01.192Z",
+        "confidence": 5,
         "security": {
           "level": "danger",
           "findings": [
@@ -45854,13 +44663,6 @@
             {
               "rule": "dangerous-module",
               "severity": "high",
-              "file": "loopx/control_plane/measure-worker.cjs",
-              "line": 1,
-              "detail": "运行时代码引入 node:worker_threads"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
               "file": "apps/workbench/scripts/browser-preflight.mjs",
               "line": 4,
               "detail": "静态引入 node:child_process（运行时代码）"
@@ -45870,13 +44672,6 @@
               "severity": "high",
               "file": "apps/workbench/scripts/build-workspaces.mjs",
               "line": 3,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "apps/workbench/scripts/check-publish.mjs",
-              "line": 9,
               "detail": "静态引入 node:child_process（运行时代码）"
             },
             {
@@ -45896,30 +44691,9 @@
             {
               "rule": "dangerous-module",
               "severity": "high",
-              "file": "apps/workbench/scripts/research-reference-smoke.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "apps/workbench/scripts/research-turn-costs-smoke.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
               "file": "apps/workbench/scripts/research-usage-comparison-smoke.mjs",
               "line": 3,
               "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/chat_bundle_launcher.mjs",
-              "line": 10,
-              "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
               "rule": "dangerous-module",
@@ -45936,64 +44710,29 @@
               "detail": "静态引入 node:vm（工具链脚本）"
             },
             {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/run_control_plane_ts_tests.mjs",
-              "line": 12,
-              "detail": "静态引入 node:child_process（工具链脚本）"
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "deprecated/dashboard/repo-root-anchor.mjs",
+              "line": 97,
+              "detail": "动态 import() 固定路径 typescript"
             },
             {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/test-python.mjs",
-              "line": 1,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "benchmark/microbench/m4_workbench_harness.mjs",
-              "line": 18,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/ci/lint-external-transports.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/ci/merge-dashboard-coverage.test.mjs",
-              "line": 7,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/ci/run-dashboard-coverage.mjs",
-              "line": 7,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/ci/run-dashboard-coverage.mjs",
-              "line": 170,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
+              "rule": "dynamic-import-literal",
+              "severity": "low",
+              "file": "apps/workbench/scripts/codex-voice-probe.mjs",
+              "line": 17,
+              "detail": "动态 import() 固定路径 playwright-core"
             }
           ],
           "scannedFiles": 30
         },
         "health": {
-          "manifestValid": true,
+          "manifestValid": false,
           "dshBundleDeclared": false,
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:20.191Z",
+        "lastVerifiedAt": "2026-12-27T00:31:01.192Z",
         "resource": null
       },
       "resource": null
@@ -46149,22 +44888,15 @@
       "resource": null
     },
     "ThinkFlowLab/OpenDirector": {
-      "pushedAt": "2026-12-26T20:03:42Z",
-      "scannedAt": "2026-12-26T20:44:45.112Z",
+      "pushedAt": "2026-12-26T21:19:06Z",
+      "scannedAt": "2026-12-27T00:31:27.332Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:45.112Z",
+        "scannedAt": "2026-12-27T00:31:27.332Z",
         "confidence": 20,
         "security": {
           "level": "danger",
           "findings": [
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "plugins/deepseek-harness/desktop-launch.js",
-              "line": 1,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
             {
               "rule": "dangerous-module",
               "severity": "high",
@@ -46189,58 +44921,9 @@
             {
               "rule": "dangerous-module",
               "severity": "high",
-              "file": "plugins/deepseek-harness/runtime.js",
-              "line": 43,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "plugins/deepseek-harness/sources.js",
-              "line": 4,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "plugins/deepseek-harness/updates.js",
-              "line": 1,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
               "file": "plugins/deepseek-harness/windows-upgrade.js",
               "line": 2,
               "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/run-browser-suite.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/verify_selection_panels_browser.mjs",
-              "line": 5,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/verify_tool_placeholders_browser.mjs",
-              "line": 5,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/verify_video_preview_browser.mjs",
-              "line": 11,
-              "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
               "rule": "dynamic-import-literal",
@@ -46271,32 +44954,74 @@
               "detail": "动态 import() 固定路径 /src/backend/projects.ts"
             },
             {
-              "rule": "dynamic-import-literal",
+              "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/verify_selection_panels_browser.mjs",
-              "line": 67,
-              "detail": "动态 import() 固定路径 /src/features/providers/model.ts"
+              "file": "website/installers.mjs",
+              "line": 6,
+              "detail": "硬编码外联地址 atomgit.com（非生态白名单域）"
             },
             {
-              "rule": "dynamic-import-literal",
+              "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/verify_selection_panels_browser.mjs",
-              "line": 69,
-              "detail": "动态 import() 固定路径 /src/backend/workspace.ts"
+              "file": "website/installers.test.mjs",
+              "line": 108,
+              "detail": "硬编码外联地址 example.org（非生态白名单域）"
             },
             {
-              "rule": "dynamic-import-literal",
+              "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/verify_selection_panels_browser.mjs",
-              "line": 71,
-              "detail": "动态 import() 固定路径 /src/backend/projects.ts"
+              "file": "website/installers.test.mjs",
+              "line": 134,
+              "detail": "硬编码外联地址 atomgit.com（非生态白名单域）"
             },
             {
-              "rule": "dynamic-import-literal",
+              "rule": "external-endpoint",
               "severity": "low",
-              "file": "scripts/verify_selection_panels_browser.mjs",
-              "line": 101,
-              "detail": "动态 import() 固定路径 /src/backend/creationClient.ts"
+              "file": "website/installers.test.mjs",
+              "line": 151,
+              "detail": "硬编码外联地址 example.org（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "plugins/deepseek-harness/client.js",
+              "line": 468,
+              "detail": "硬编码外联地址 pypi.org（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "plugins/deepseek-harness/client.js",
+              "line": 1167,
+              "detail": "硬编码外联地址 thinkflowlab.github.io（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "plugins/deepseek-harness/client.js",
+              "line": 1804,
+              "detail": "硬编码外联地址 studio.example.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "plugins/deepseek-harness/desktop-upgrade.js",
+              "line": 99,
+              "detail": "硬编码外联地址 atomgit.com（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "plugins/deepseek-harness/runtime-tools.js",
+              "line": 12,
+              "detail": "硬编码外联地址 files.pythonhosted.org（非生态白名单域）"
+            },
+            {
+              "rule": "external-endpoint",
+              "severity": "low",
+              "file": "plugins/deepseek-harness/runtime-tools.js",
+              "line": 20,
+              "detail": "硬编码外联地址 files.pythonhosted.org（非生态白名单域）"
             }
           ],
           "scannedFiles": 30
@@ -46307,7 +45032,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:45.112Z",
+        "lastVerifiedAt": "2026-12-27T00:31:27.332Z",
         "resource": null
       },
       "resource": null
@@ -46614,57 +45339,15 @@
       "resource": null
     },
     "ccch1mneyyy/dsh-TUI": {
-      "pushedAt": "2026-12-26T20:38:47Z",
-      "scannedAt": "2026-12-26T20:44:13.428Z",
+      "pushedAt": "2026-12-26T23:51:03Z",
+      "scannedAt": "2026-12-27T00:30:55.399Z",
       "verification": {
         "status": "verified",
-        "scannedAt": "2026-12-26T20:44:13.428Z",
-        "confidence": 20,
+        "scannedAt": "2026-12-27T00:30:55.399Z",
+        "confidence": 45,
         "security": {
-          "level": "danger",
+          "level": "warn",
           "findings": [
-            {
-              "rule": "dangerous-module",
-              "severity": "high",
-              "file": "cli/process.mjs",
-              "line": 2,
-              "detail": "静态引入 node:child_process（运行时代码）"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "bin/dsh-tui.js",
-              "line": 34,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "bin/dsh-tui.js",
-              "line": 766,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "bin/dsh-tui.js",
-              "line": 1674,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "bin/dsh-tui.js",
-              "line": 1804,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "bin/dsh-tui.js",
-              "line": 1833,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
             {
               "rule": "dangerous-module",
               "severity": "medium",
@@ -46687,20 +45370,6 @@
               "detail": "静态引入 node:child_process（工具链脚本）"
             },
             {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/dev-test.mjs",
-              "line": 3,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-dynamic",
-              "severity": "medium",
-              "file": "scripts/gen-backend-index.mjs",
-              "line": 104,
-              "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
               "rule": "dynamic-import-dynamic",
               "severity": "medium",
               "file": "scripts/gen-settings-json.mjs",
@@ -46720,27 +45389,6 @@
               "file": "scripts/gen-settings-json.mjs",
               "line": 24,
               "detail": "import() 参数为运行时表达式，路径不可静态审计"
-            },
-            {
-              "rule": "dangerous-module",
-              "severity": "medium",
-              "file": "scripts/make-installer-bundle.mjs",
-              "line": 19,
-              "detail": "静态引入 node:child_process（工具链脚本）"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/dsh-tui.js",
-              "line": 1275,
-              "detail": "动态 import() 固定路径 node:readline/promises"
-            },
-            {
-              "rule": "dynamic-import-literal",
-              "severity": "low",
-              "file": "bin/dsh-tui.js",
-              "line": 1300,
-              "detail": "动态 import() 固定路径 node:readline/promises"
             }
           ],
           "scannedFiles": 30
@@ -46751,7 +45399,7 @@
           "applyEntry": false,
           "buildStatus": "unknown"
         },
-        "lastVerifiedAt": "2026-12-26T20:44:13.428Z",
+        "lastVerifiedAt": "2026-12-27T00:30:55.399Z",
         "resource": null
       },
       "resource": null
